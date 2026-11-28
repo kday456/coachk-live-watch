@@ -1096,14 +1096,6 @@
     "rotowire_rss": "2026-11-25T09:07:00+00:00"
    }
   },
-  "jarrett allen|OUT|2026-11-07": {
-   "first_src": "rotowire_rss",
-   "first_ts": "2026-11-07T10:11:00+00:00",
-   "seen": {
-    "espn_injuries": "2026-11-07T15:07:00+00:00",
-    "rotowire_rss": "2026-11-07T10:11:00+00:00"
-   }
-  },
   "jarrett allen|OUT|2026-11-08": {
    "first_src": "espn_injuries",
    "first_ts": "2026-11-08T16:01:00+00:00",
@@ -1547,6 +1539,15 @@
     "espn_news": "2026-11-26T22:45:16+00:00"
    }
   },
+  "joel embiid|OUT|2026-11-27": {
+   "first_src": "rotowire_rss",
+   "first_ts": "2026-11-27T09:48:00+00:00",
+   "seen": {
+    "bsky_rotowire": "2026-11-28T05:48:01+00:00",
+    "espn_injuries": "2026-11-28T05:48:00+00:00",
+    "rotowire_rss": "2026-11-27T09:48:00+00:00"
+   }
+  },
   "joel embiid|STARTING|2026-11-08": {
    "first_src": "beat_phi_aaronson",
    "first_ts": "2026-11-08T20:41:30+00:00",
@@ -1891,6 +1892,15 @@
     "rotowire_rss": "2026-11-16T10:07:00+00:00"
    }
   },
+  "lebron james|OUT|2026-11-27": {
+   "first_src": "rotowire_rss",
+   "first_ts": "2026-11-27T09:46:00+00:00",
+   "seen": {
+    "bsky_rotowire": "2026-11-28T05:46:10+00:00",
+    "bsky_sportsethos": "2026-11-28T05:45:42+00:00",
+    "rotowire_rss": "2026-11-27T09:46:00+00:00"
+   }
+  },
   "luka doncic|OUT|2026-11-08": {
    "first_src": "rotowire_rss",
    "first_ts": "2026-11-08T10:20:00+00:00",
@@ -2029,6 +2039,13 @@
    "first_ts": "2026-11-12T05:03:32+00:00",
    "seen": {
     "bsky_sportsethos": "2026-11-12T05:03:32+00:00"
+   }
+  },
+  "nikola jokic|OUT|2026-11-27": {
+   "first_src": "bsky_sportsethos",
+   "first_ts": "2026-11-28T05:19:34+00:00",
+   "seen": {
+    "bsky_sportsethos": "2026-11-28T05:19:34+00:00"
    }
   },
   "nikola jokic|STARTING|2026-11-22": {
@@ -2207,13 +2224,6 @@
    "seen": {
     "bsky_rotowire": "2026-11-23T22:54:28+00:00",
     "bsky_sportsethos": "2026-11-23T23:00:46+00:00"
-   }
-  },
-  "pascal siakam|NEWS|2026-11-06": {
-   "first_src": "rotowire_rss",
-   "first_ts": "2026-11-07T04:51:00+00:00",
-   "seen": {
-    "rotowire_rss": "2026-11-07T04:51:00+00:00"
    }
   },
   "pascal siakam|NEWS|2026-11-12": {
@@ -2881,14 +2891,6 @@
    "first_ts": "2026-11-11T14:58:00+00:00",
    "seen": {
     "espn_injuries": "2026-11-11T14:58:00+00:00"
-   }
-  },
-  "tyrese haliburton|NEWS|2026-11-07": {
-   "first_src": "rotowire_rss",
-   "first_ts": "2026-11-07T12:46:00+00:00",
-   "seen": {
-    "espn_injuries": "2026-11-07T20:46:00+00:00",
-    "rotowire_rss": "2026-11-07T12:46:00+00:00"
    }
   },
   "tyrese haliburton|NEWS|2026-11-17": {
