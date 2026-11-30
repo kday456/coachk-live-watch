@@ -257,6 +257,15 @@
     "espn_injuries": "2026-11-23T18:38:00+00:00"
    }
   },
+  "allen graves|QUESTIONABLE|2026-11-30": {
+   "first_src": "beat_tor_lewenberg",
+   "first_ts": "2026-11-30T21:19:44+00:00",
+   "seen": {
+    "beat_tor_lewenberg": "2026-11-30T21:19:44+00:00",
+    "bsky_sportsethos": "2026-11-30T21:38:59+00:00",
+    "espn_injuries": "2026-11-30T21:25:00+00:00"
+   }
+  },
   "allen graves|STARTING|2026-11-23": {
    "first_src": "beat_tor_lewenberg",
    "first_ts": "2026-11-24T00:09:08+00:00",
@@ -517,6 +526,14 @@
     "espn_injuries": "2026-11-28T16:14:00+00:00"
    }
   },
+  "cade cunningham|OUT|2026-11-30": {
+   "first_src": "espn_injuries",
+   "first_ts": "2026-11-30T18:20:00+00:00",
+   "seen": {
+    "bsky_sportsethos": "2026-11-30T18:26:20+00:00",
+    "espn_injuries": "2026-11-30T18:20:00+00:00"
+   }
+  },
   "cameron boozer|OUT|2026-11-20": {
    "first_src": "espn_injuries",
    "first_ts": "2026-11-20T23:12:00+00:00",
@@ -600,6 +617,13 @@
     "espn_injuries": "2026-11-28T16:13:00+00:00"
    }
   },
+  "damian lillard|OUT|2026-11-30": {
+   "first_src": "espn_injuries",
+   "first_ts": "2026-11-30T13:21:00+00:00",
+   "seen": {
+    "espn_injuries": "2026-11-30T13:21:00+00:00"
+   }
+  },
   "daniss jenkins|STARTING|2026-11-09": {
    "first_src": "bsky_rotowire",
    "first_ts": "2026-11-09T23:48:46+00:00",
@@ -667,6 +691,14 @@
     "espn_injuries": "2026-11-28T19:23:00+00:00"
    }
   },
+  "dean wade|OUT|2026-11-30": {
+   "first_src": "bsky_sportsethos",
+   "first_ts": "2026-11-30T22:14:00+00:00",
+   "seen": {
+    "beat_phi_mizell": "2026-11-30T22:14:08+00:00",
+    "bsky_sportsethos": "2026-11-30T22:14:00+00:00"
+   }
+  },
   "dean wade|STARTING|2026-11-15": {
    "first_src": "beat_phi_aaronson",
    "first_ts": "2026-11-15T16:20:51+00:00",
@@ -700,13 +732,12 @@
     "bsky_sportsethos": "2026-11-10T00:45:28+00:00"
    }
   },
-  "demar derozan|PROBABLE|2026-11-09": {
+  "demar derozan|QUESTIONABLE|2026-11-30": {
    "first_src": "espn_injuries",
-   "first_ts": "2026-11-09T19:20:00+00:00",
+   "first_ts": "2026-11-30T18:29:00+00:00",
    "seen": {
-    "bsky_sportsethos": "2026-11-09T19:27:28+00:00",
-    "espn_injuries": "2026-11-09T19:20:00+00:00",
-    "reddit_fantasybball": "2026-11-09T19:42:48+00:00"
+    "bsky_rotowire": "2026-11-30T18:29:32+00:00",
+    "espn_injuries": "2026-11-30T18:29:00+00:00"
    }
   },
   "deni avdija|OUT|2026-11-17": {
@@ -733,6 +764,13 @@
     "bsky_rotowire": "2026-11-20T00:21:38+00:00",
     "bsky_sportsethos": "2026-11-20T00:21:11+00:00",
     "espn_injuries": "2026-11-20T03:55:00+00:00"
+   }
+  },
+  "deni avdija|OUT|2026-11-29": {
+   "first_src": "espn_injuries",
+   "first_ts": "2026-11-30T00:56:00+00:00",
+   "seen": {
+    "espn_injuries": "2026-11-30T00:56:00+00:00"
    }
   },
   "derik queen|STARTING|2026-11-20": {
@@ -905,6 +943,13 @@
     "bsky_sportsethos": "2026-11-17T23:12:39+00:00"
    }
   },
+  "herbert jones|OUT|2026-11-30": {
+   "first_src": "espn_injuries",
+   "first_ts": "2026-11-30T20:25:00+00:00",
+   "seen": {
+    "espn_injuries": "2026-11-30T20:25:00+00:00"
+   }
+  },
   "immanuel quickley|AVAILABLE|2026-11-11": {
    "first_src": "reddit_fantasybball",
    "first_ts": "2026-11-11T22:25:21+00:00",
@@ -925,13 +970,6 @@
    "seen": {
     "bsky_rotowire": "2026-11-09T22:54:22+00:00",
     "espn_injuries": "2026-11-10T03:02:00+00:00"
-   }
-  },
-  "immanuel quickley|QUESTIONABLE|2026-11-09": {
-   "first_src": "beat_tor_lewenberg",
-   "first_ts": "2026-11-09T18:22:22+00:00",
-   "seen": {
-    "beat_tor_lewenberg": "2026-11-09T18:22:22+00:00"
    }
   },
   "immanuel quickley|QUESTIONABLE|2026-11-10": {
@@ -1089,6 +1127,14 @@
    "seen": {
     "bsky_rotowire": "2026-11-23T22:08:57+00:00",
     "espn_injuries": "2026-11-23T22:08:00+00:00"
+   }
+  },
+  "jalen duren|OUT|2026-11-30": {
+   "first_src": "beat_det_sankofa",
+   "first_ts": "2026-11-30T18:23:56+00:00",
+   "seen": {
+    "beat_det_sankofa": "2026-11-30T18:23:56+00:00",
+    "espn_injuries": "2026-11-30T18:25:00+00:00"
    }
   },
   "jalen slawson|STARTING|2026-11-13": {
@@ -1329,6 +1375,21 @@
    "first_ts": "2026-11-29T04:47:00+00:00",
    "seen": {
     "espn_injuries": "2026-11-29T04:47:00+00:00"
+   }
+  },
+  "jaylen brown|OUT|2026-11-29": {
+   "first_src": "rotowire_rss",
+   "first_ts": "2026-11-30T02:07:00+00:00",
+   "seen": {
+    "rotowire_rss": "2026-11-30T02:07:00+00:00"
+   }
+  },
+  "jaylen brown|OUT|2026-11-30": {
+   "first_src": "espn_injuries",
+   "first_ts": "2026-11-30T22:07:00+00:00",
+   "seen": {
+    "bsky_rotowire": "2026-11-30T22:07:28+00:00",
+    "espn_injuries": "2026-11-30T22:07:00+00:00"
    }
   },
   "jaylen wells|NEWS|2026-11-18": {
@@ -1806,6 +1867,13 @@
     "espn_injuries": "2026-11-28T19:45:00+00:00"
    }
   },
+  "kasparas jakucionis|OUT|2026-11-30": {
+   "first_src": "espn_injuries",
+   "first_ts": "2026-11-30T19:36:00+00:00",
+   "seen": {
+    "espn_injuries": "2026-11-30T19:36:00+00:00"
+   }
+  },
   "kawhi leonard|OUT|2026-11-09": {
    "first_src": "beat_tor_lewenberg",
    "first_ts": "2026-11-09T22:48:15+00:00",
@@ -1863,15 +1931,6 @@
     "beat_det_sankofa": "2026-11-18T00:35:40+00:00"
    }
   },
-  "keyonte george|OUT|2026-11-08": {
-   "first_src": "espn_injuries",
-   "first_ts": "2026-11-09T02:24:00+00:00",
-   "seen": {
-    "bsky_rotowire": "2026-11-09T02:24:13+00:00",
-    "espn_injuries": "2026-11-09T02:24:00+00:00",
-    "reddit_fantasybball": "2026-11-09T02:41:46+00:00"
-   }
-  },
   "keyonte george|OUT|2026-11-09": {
    "first_src": "espn_injuries",
    "first_ts": "2026-11-10T00:08:00+00:00",
@@ -1908,13 +1967,6 @@
    "seen": {
     "bsky_sportsethos": "2026-11-28T19:36:44+00:00",
     "espn_injuries": "2026-11-28T19:36:00+00:00"
-   }
-  },
-  "lauri markkanen|OUT|2026-11-09": {
-   "first_src": "espn_injuries",
-   "first_ts": "2026-11-09T15:46:00+00:00",
-   "seen": {
-    "espn_injuries": "2026-11-09T15:46:00+00:00"
    }
   },
   "lauri markkanen|OUT|2026-11-10": {
@@ -1996,13 +2048,6 @@
    "first_ts": "2026-11-15T15:29:00+00:00",
    "seen": {
     "espn_injuries": "2026-11-15T15:29:00+00:00"
-   }
-  },
-  "mikel brown|OUT|2026-11-09": {
-   "first_src": "espn_injuries",
-   "first_ts": "2026-11-09T15:46:00+00:00",
-   "seen": {
-    "espn_injuries": "2026-11-09T15:46:00+00:00"
    }
   },
   "mikel brown|OUT|2026-11-11": {
@@ -2113,6 +2158,13 @@
     "bsky_rotowire": "2026-11-29T22:48:07+00:00",
     "bsky_sportsethos": "2026-11-29T23:08:02+00:00",
     "espn_injuries": "2026-11-29T22:48:00+00:00"
+   }
+  },
+  "myles turner|OUT|2026-11-30": {
+   "first_src": "espn_news",
+   "first_ts": "2026-11-30T21:24:07+00:00",
+   "seen": {
+    "espn_news": "2026-11-30T21:24:07+00:00"
    }
   },
   "nate ament|STARTING|2026-11-11": {
@@ -2452,15 +2504,6 @@
     "espn_injuries": "2026-11-19T21:50:00+00:00"
    }
   },
-  "quentin grimes|OUT|2026-11-09": {
-   "first_src": "espn_injuries",
-   "first_ts": "2026-11-09T18:13:00+00:00",
-   "seen": {
-    "bsky_sportsethos": "2026-11-09T18:15:28+00:00",
-    "espn_injuries": "2026-11-09T18:13:00+00:00",
-    "espn_news": "2026-11-10T03:18:31+00:00"
-   }
-  },
   "quentin grimes|OUT|2026-11-11": {
    "first_src": "espn_injuries",
    "first_ts": "2026-11-11T19:06:00+00:00",
@@ -2476,11 +2519,11 @@
     "espn_injuries": "2026-11-12T15:01:00+00:00"
    }
   },
-  "quenton jackson|NEWS|2026-11-09": {
-   "first_src": "espn_news",
-   "first_ts": "2026-11-09T21:27:07+00:00",
+  "quenton jackson|AVAILABLE|2026-11-30": {
+   "first_src": "bsky_sportsethos",
+   "first_ts": "2026-11-30T22:22:03+00:00",
    "seen": {
-    "espn_news": "2026-11-09T21:27:07+00:00"
+    "bsky_sportsethos": "2026-11-30T22:22:03+00:00"
    }
   },
   "quenton jackson|OUT|2026-11-28": {
@@ -2528,6 +2571,13 @@
    "first_ts": "2026-11-29T22:10:00+00:00",
    "seen": {
     "espn_injuries": "2026-11-29T22:10:00+00:00"
+   }
+  },
+  "robert williams|OUT|2026-11-30": {
+   "first_src": "espn_injuries",
+   "first_ts": "2026-11-30T13:21:00+00:00",
+   "seen": {
+    "espn_injuries": "2026-11-30T13:21:00+00:00"
    }
   },
   "ronald holland|DOUBTFUL|2026-11-20": {
@@ -2728,6 +2778,20 @@
     "beat_ind_agness": "2026-11-24T00:12:10+00:00"
    }
   },
+  "spencer jones|OUT|2026-11-29": {
+   "first_src": "beat_den_benedetto",
+   "first_ts": "2026-11-30T01:22:37+00:00",
+   "seen": {
+    "beat_den_benedetto": "2026-11-30T01:22:37+00:00"
+   }
+  },
+  "spencer jones|OUT|2026-11-30": {
+   "first_src": "espn_injuries",
+   "first_ts": "2026-11-30T18:32:00+00:00",
+   "seen": {
+    "espn_injuries": "2026-11-30T18:32:00+00:00"
+   }
+  },
   "svi mykhailiuk|OUT|2026-11-29": {
    "first_src": "espn_injuries",
    "first_ts": "2026-11-29T20:54:00+00:00",
@@ -2735,18 +2799,18 @@
     "espn_injuries": "2026-11-29T20:54:00+00:00"
    }
   },
+  "svi mykhailiuk|OUT|2026-11-30": {
+   "first_src": "espn_injuries",
+   "first_ts": "2026-11-30T13:15:00+00:00",
+   "seen": {
+    "espn_injuries": "2026-11-30T13:15:00+00:00"
+   }
+  },
   "tacko fall|STARTING|2026-11-28": {
    "first_src": "beat_phi_aaronson",
    "first_ts": "2026-11-29T01:59:33+00:00",
    "seen": {
     "beat_phi_aaronson": "2026-11-29T01:59:33+00:00"
-   }
-  },
-  "trendon watford|OUT|2026-11-09": {
-   "first_src": "espn_injuries",
-   "first_ts": "2026-11-09T20:50:00+00:00",
-   "seen": {
-    "espn_injuries": "2026-11-09T20:50:00+00:00"
    }
   },
   "trendon watford|OUT|2026-11-10": {
@@ -2814,13 +2878,6 @@
     "espn_injuries": "2026-11-12T20:48:00+00:00"
    }
   },
-  "trey murphy|OUT|2026-11-09": {
-   "first_src": "espn_injuries",
-   "first_ts": "2026-11-09T20:49:00+00:00",
-   "seen": {
-    "espn_injuries": "2026-11-09T20:49:00+00:00"
-   }
-  },
   "trey murphy|OUT|2026-11-11": {
    "first_src": "bsky_sportsethos",
    "first_ts": "2026-11-11T23:47:53+00:00",
@@ -2878,6 +2935,14 @@
    "first_ts": "2026-11-22T15:07:00+00:00",
    "seen": {
     "espn_injuries": "2026-11-22T15:07:00+00:00"
+   }
+  },
+  "trey murphy|OUT|2026-11-30": {
+   "first_src": "espn_injuries",
+   "first_ts": "2026-11-30T20:21:00+00:00",
+   "seen": {
+    "bsky_sportsethos": "2026-11-30T20:21:34+00:00",
+    "espn_injuries": "2026-11-30T20:21:00+00:00"
    }
   },
   "ty jerome|OUT|2026-11-14": {
@@ -2954,6 +3019,14 @@
     "rotowire_rss": "2026-11-28T11:37:00+00:00"
    }
   },
+  "tyrese haliburton|AVAILABLE|2026-11-30": {
+   "first_src": "bsky_sportsethos",
+   "first_ts": "2026-11-30T19:12:32+00:00",
+   "seen": {
+    "bsky_rotowire": "2026-11-30T19:14:32+00:00",
+    "bsky_sportsethos": "2026-11-30T19:12:32+00:00"
+   }
+  },
   "tyrese haliburton|NEWS|2026-11-17": {
    "first_src": "rotowire_rss",
    "first_ts": "2026-11-17T10:46:00+00:00",
@@ -3016,6 +3089,29 @@
    "first_ts": "2026-11-28T19:07:43+00:00",
    "seen": {
     "beat_ind_agness": "2026-11-28T19:07:43+00:00"
+   }
+  },
+  "tyrese haliburton|OUT|2026-11-30": {
+   "first_src": "espn_news",
+   "first_ts": "2026-11-30T20:07:18+00:00",
+   "seen": {
+    "espn_news": "2026-11-30T20:07:18+00:00"
+   }
+  },
+  "tyrese haliburton|PROBABLE|2026-11-29": {
+   "first_src": "rotowire_rss",
+   "first_ts": "2026-11-30T02:03:00+00:00",
+   "seen": {
+    "rotowire_rss": "2026-11-30T02:03:00+00:00"
+   }
+  },
+  "tyrese haliburton|PROBABLE|2026-11-30": {
+   "first_src": "espn_injuries",
+   "first_ts": "2026-11-30T22:02:00+00:00",
+   "seen": {
+    "beat_ind_agness": "2026-11-30T22:04:38+00:00",
+    "bsky_rotowire": "2026-11-30T22:02:59+00:00",
+    "espn_injuries": "2026-11-30T22:02:00+00:00"
    }
   },
   "tyrese maxey|OUT|2026-11-17": {
@@ -3128,6 +3224,14 @@
     "espn_injuries": "2026-11-13T18:11:00+00:00"
    }
   },
+  "yves missi|OUT|2026-11-30": {
+   "first_src": "espn_injuries",
+   "first_ts": "2026-11-30T20:24:00+00:00",
+   "seen": {
+    "bsky_sportsethos": "2026-11-30T20:24:24+00:00",
+    "espn_injuries": "2026-11-30T20:24:00+00:00"
+   }
+  },
   "zach edey|DOUBTFUL|2026-11-28": {
    "first_src": "espn_injuries",
    "first_ts": "2026-11-28T23:12:00+00:00",
@@ -3178,11 +3282,12 @@
     "espn_injuries": "2026-11-29T16:04:00+00:00"
    }
   },
-  "zion williamson|OUT|2026-11-09": {
+  "zach edey|OUT|2026-11-30": {
    "first_src": "espn_injuries",
-   "first_ts": "2026-11-09T21:49:00+00:00",
+   "first_ts": "2026-11-30T13:13:00+00:00",
    "seen": {
-    "espn_injuries": "2026-11-09T21:49:00+00:00"
+    "bsky_sportsethos": "2026-11-30T22:06:24+00:00",
+    "espn_injuries": "2026-11-30T13:13:00+00:00"
    }
   },
   "zion williamson|OUT|2026-11-20": {
