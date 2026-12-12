@@ -1,5 +1,5 @@
 {
- "date": "2026-12-11",
+ "date": "2026-12-12",
  "teams": {
   "BKN": [
    {
@@ -31,20 +31,20 @@
     "name": "Chaney Johnson"
    },
    {
-    "id": "3907823",
-    "name": "Terance Mann"
-   },
-   {
     "id": "4687718",
     "name": "Josh Minott"
+   },
+   {
+    "id": "4397688",
+    "name": "Trey Murphy III"
    },
    {
     "id": "4702670",
     "name": "Grant Nelson"
    },
    {
-    "id": "4278104",
-    "name": "Michael Porter Jr."
+    "id": "4277956",
+    "name": "Jordan Poole"
    },
    {
     "id": "5037873",
@@ -619,6 +619,10 @@
     "name": "DeAndre Jordan"
    },
    {
+    "id": "3907823",
+    "name": "Terance Mann"
+   },
+   {
     "id": "4683634",
     "name": "Bennedict Mathurin"
    },
@@ -635,16 +639,12 @@
     "name": "Yves Missi"
    },
    {
-    "id": "4397688",
-    "name": "Trey Murphy III"
-   },
-   {
     "id": "4703115",
     "name": "Jaron Pierre Jr."
    },
    {
-    "id": "4277956",
-    "name": "Jordan Poole"
+    "id": "4278104",
+    "name": "Michael Porter Jr."
    },
    {
     "id": "4869780",
