@@ -1,6 +1,13 @@
 {
  "last_weekly": "2026-12-16T17:32:09+00:00",
  "stories": {
+  "DEN|AVAILABLE|2026-12-16|cant-imagine-hachimura-dunn-or-jones": {
+   "first_src": "beat_den_benedetto",
+   "first_ts": "2026-12-17T04:00:18+00:00",
+   "seen": {
+    "beat_den_benedetto": "2026-12-17T04:00:18+00:00"
+   }
+  },
   "DEN|OUT|2026-12-09|gary-payton-ii-is-questionable-for": {
    "first_src": "beat_den_benedetto",
    "first_ts": "2026-12-09T22:11:55+00:00",
@@ -617,12 +624,26 @@
     "espn_injuries": "2026-12-17T00:22:00+00:00"
    }
   },
+  "isaiah hartenstein|OUT|2026-12-17": {
+   "first_src": "espn_injuries",
+   "first_ts": "2026-12-17T14:56:00+00:00",
+   "seen": {
+    "espn_injuries": "2026-12-17T14:56:00+00:00"
+   }
+  },
   "isaiah joe|OUT|2026-12-16": {
    "first_src": "bsky_sportsethos",
    "first_ts": "2026-12-16T23:05:10+00:00",
    "seen": {
     "bsky_sportsethos": "2026-12-16T23:05:10+00:00",
     "espn_injuries": "2026-12-16T23:08:00+00:00"
+   }
+  },
+  "isaiah joe|OUT|2026-12-17": {
+   "first_src": "espn_injuries",
+   "first_ts": "2026-12-17T14:49:00+00:00",
+   "seen": {
+    "espn_injuries": "2026-12-17T14:49:00+00:00"
    }
   },
   "isaiah stewart|OUT|2026-11-27": {
@@ -682,6 +703,13 @@
     "espn_news": "2026-12-16T22:48:46+00:00"
    }
   },
+  "ja morant|NEWS|2026-12-17": {
+   "first_src": "espn_news",
+   "first_ts": "2026-12-17T16:13:49+00:00",
+   "seen": {
+    "espn_news": "2026-12-17T16:13:49+00:00"
+   }
+  },
   "ja morant|QUESTIONABLE|2026-11-28": {
    "first_src": "bsky_sportsethos",
    "first_ts": "2026-11-29T01:04:34+00:00",
@@ -717,6 +745,13 @@
    "first_ts": "2026-12-15T22:10:00+00:00",
    "seen": {
     "espn_injuries": "2026-12-15T22:10:00+00:00"
+   }
+  },
+  "jaime jaquez|OUT|2026-12-17": {
+   "first_src": "espn_injuries",
+   "first_ts": "2026-12-17T14:59:00+00:00",
+   "seen": {
+    "espn_injuries": "2026-12-17T14:59:00+00:00"
    }
   },
   "jakobe walter|OUT|2026-11-27": {
@@ -840,6 +875,13 @@
    "seen": {
     "beat_tor_lewenberg": "2026-12-16T23:09:25+00:00",
     "espn_injuries": "2026-12-16T23:13:00+00:00"
+   }
+  },
+  "jamison battle|OUT|2026-12-17": {
+   "first_src": "espn_injuries",
+   "first_ts": "2026-12-17T14:53:00+00:00",
+   "seen": {
+    "espn_injuries": "2026-12-17T14:53:00+00:00"
    }
   },
   "jarrett allen|AVAILABLE|2026-12-06": {
@@ -1000,13 +1042,6 @@
    "seen": {
     "bsky_sportsethos": "2026-12-13T22:09:54+00:00",
     "espn_injuries": "2026-12-13T22:14:00+00:00"
-   }
-  },
-  "jaylen wells|NEWS|2026-11-25": {
-   "first_src": "espn_news",
-   "first_ts": "2026-11-26T03:42:31+00:00",
-   "seen": {
-    "espn_news": "2026-11-26T03:42:31+00:00"
    }
   },
   "jaylin williams|OUT|2026-11-28": {
@@ -1561,6 +1596,13 @@
    "first_ts": "2026-12-16T18:26:00+00:00",
    "seen": {
     "espn_injuries": "2026-12-16T18:26:00+00:00"
+   }
+  },
+  "nate ament|OUT|2026-12-17": {
+   "first_src": "espn_injuries",
+   "first_ts": "2026-12-17T15:00:00+00:00",
+   "seen": {
+    "espn_injuries": "2026-12-17T15:00:00+00:00"
    }
   },
   "nate bittle|STARTING|2026-12-16": {
