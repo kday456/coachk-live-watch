@@ -1,5 +1,5 @@
 {
- "date": "2026-12-17",
+ "date": "2026-12-18",
  "teams": {
   "BKN": [
    {
@@ -167,8 +167,12 @@
     "name": "Alpha Diallo"
    },
    {
-    "id": "3064290",
-    "name": "Aaron Gordon"
+    "id": "2991139",
+    "name": "Kris Dunn"
+   },
+   {
+    "id": "4066648",
+    "name": "Rui Hachimura"
    },
    {
     "id": "4433607",
@@ -195,16 +199,16 @@
     "name": "Tyus Jones"
    },
    {
+    "id": "3936099",
+    "name": "Derrick Jones Jr."
+   },
+   {
     "id": "3936299",
     "name": "Jamal Murray"
    },
    {
     "id": "4433629",
     "name": "Ryan Nembhard"
-   },
-   {
-    "id": "4431690",
-    "name": "Zeke Nnaji"
    },
    {
     "id": "4432181",

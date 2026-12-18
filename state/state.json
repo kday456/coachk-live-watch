@@ -1,18 +1,5 @@
 {
  "games": {
-  "401910090": {
-   "final_seen_at": null,
-   "minutes": {
-    "jaylen wells": {
-     "min": 17,
-     "stall": 0
-    }
-   },
-   "progress": [
-    3,
-    "7:23"
-   ]
-  },
   "401910116": {
    "final_seen_at": null,
    "minutes": {
@@ -28,19 +15,6 @@
    "progress": [
     4,
     "5:20"
-   ]
-  },
-  "401910125": {
-   "final_seen_at": null,
-   "minutes": {
-    "jaylen wells": {
-     "min": 23,
-     "stall": 0
-    }
-   },
-   "progress": [
-    4,
-    "25.5"
    ]
   },
   "401910126": {
@@ -60,14 +34,6 @@
     "3:29"
    ]
   },
-  "401910128": {
-   "final_seen_at": null,
-   "minutes": {},
-   "progress": [
-    3,
-    "0.1"
-   ]
-  },
   "401910129": {
    "final_seen_at": null,
    "minutes": {
@@ -79,6 +45,19 @@
    "progress": [
     2,
     "8:38"
+   ]
+  },
+  "401910132": {
+   "final_seen_at": null,
+   "minutes": {
+    "demar derozan": {
+     "min": 21,
+     "stall": 0
+    }
+   },
+   "progress": [
+    4,
+    "2:26"
    ]
   }
  },
@@ -134,7 +113,7 @@
    "started": true
   },
   "alpha diallo": {
-   "game": "401910116",
+   "game": "401910132",
    "prev_started": false,
    "started": false
   },
@@ -189,7 +168,7 @@
    "started": false
   },
   "bryce hopkins": {
-   "game": "401910001",
+   "game": "401910132",
    "prev_started": false,
    "started": false
   },
@@ -219,7 +198,7 @@
    "started": false
   },
   "cameron johnson": {
-   "game": "401910116",
+   "game": "401910132",
    "prev_started": true,
    "started": true
   },
@@ -249,7 +228,7 @@
    "started": false
   },
   "christian braun": {
-   "game": "401910116",
+   "game": "401910132",
    "prev_started": true,
    "started": true
   },
@@ -289,7 +268,7 @@
    "started": true
   },
   "daron holmes": {
-   "game": "401909316",
+   "game": "401910132",
    "prev_started": false,
    "started": false
   },
@@ -309,7 +288,7 @@
    "started": true
   },
   "demar derozan": {
-   "game": "401910116",
+   "game": "401910132",
    "prev_started": false,
    "started": false
   },
@@ -444,7 +423,7 @@
    "started": false
   },
   "jamal murray": {
-   "game": "401910116",
+   "game": "401910132",
    "prev_started": true,
    "started": true
   },
@@ -584,7 +563,7 @@
    "started": false
   },
   "julian strawther": {
-   "game": "401910116",
+   "game": "401910132",
    "prev_started": false,
    "started": false
   },
@@ -694,7 +673,7 @@
    "started": false
   },
   "marvin bagley": {
-   "game": "401910116",
+   "game": "401910132",
    "prev_started": false,
    "started": false
   },
@@ -749,7 +728,7 @@
    "started": false
   },
   "nikola jokic": {
-   "game": "401910116",
+   "game": "401910132",
    "prev_started": true,
    "started": true
   },
@@ -844,7 +823,7 @@
    "started": false
   },
   "ryan nembhard": {
-   "game": "401910116",
+   "game": "401910132",
    "prev_started": false,
    "started": false
   },
@@ -934,9 +913,9 @@
    "started": false
   },
   "trevon brazile": {
-   "game": "401910116",
+   "game": "401910132",
    "prev_started": false,
-   "started": false
+   "started": true
   },
   "trey murphy": {
    "game": "401937110",
@@ -979,7 +958,7 @@
    "started": false
   },
   "tyus jones": {
-   "game": "401910116",
+   "game": "401910132",
    "prev_started": false,
    "started": false
   },
@@ -1083,6 +1062,7 @@
   "beat_cle_cunningham|at://did:plc:g6ifxgrzi22eaemi4lc5pyr2/app.bsky.feed.post/3n4jajbss322b": "2026-12-17T16:44:22+00:00",
   "beat_cle_cunningham|at://did:plc:g6ifxgrzi22eaemi4lc5pyr2/app.bsky.feed.post/3n4jccvy6rs2b": "2026-12-17T16:44:22+00:00",
   "beat_cle_cunningham|at://did:plc:g6ifxgrzi22eaemi4lc5pyr2/app.bsky.feed.post/3n4ky4pwjmc23": "2026-12-17T16:44:22+00:00",
+  "beat_cle_cunningham|at://did:plc:g6ifxgrzi22eaemi4lc5pyr2/app.bsky.feed.post/3n4vpqodpek27": "2026-12-18T04:19:31+00:00",
   "beat_den_benedetto|at://did:plc:gj7ikdemlrvserzx6d2fn6k6/app.bsky.feed.post/3n42dyuz3u22b": "2026-12-15T13:06:56+00:00",
   "beat_den_benedetto|at://did:plc:gj7ikdemlrvserzx6d2fn6k6/app.bsky.feed.post/3n42exn6xks2b": "2026-12-15T13:06:56+00:00",
   "beat_den_benedetto|at://did:plc:gj7ikdemlrvserzx6d2fn6k6/app.bsky.feed.post/3n42fu56mjc2b": "2026-12-15T13:06:56+00:00",
@@ -1123,6 +1103,27 @@
   "beat_den_benedetto|at://did:plc:gj7ikdemlrvserzx6d2fn6k6/app.bsky.feed.post/3n4tn4phmsk24": "2026-12-17T16:44:22+00:00",
   "beat_den_benedetto|at://did:plc:gj7ikdemlrvserzx6d2fn6k6/app.bsky.feed.post/3n4tr2lz3bk2v": "2026-12-17T16:44:22+00:00",
   "beat_den_benedetto|at://did:plc:gj7ikdemlrvserzx6d2fn6k6/app.bsky.feed.post/3n4tsft6qd22v": "2026-12-17T16:44:22+00:00",
+  "beat_den_benedetto|at://did:plc:gj7ikdemlrvserzx6d2fn6k6/app.bsky.feed.post/3n4vpvvi3sk22": "2026-12-18T04:19:31+00:00",
+  "beat_den_benedetto|at://did:plc:gj7ikdemlrvserzx6d2fn6k6/app.bsky.feed.post/3n4vqkxyf3222": "2026-12-18T04:19:31+00:00",
+  "beat_den_benedetto|at://did:plc:gj7ikdemlrvserzx6d2fn6k6/app.bsky.feed.post/3n4vqrye42c22": "2026-12-18T04:19:31+00:00",
+  "beat_den_benedetto|at://did:plc:gj7ikdemlrvserzx6d2fn6k6/app.bsky.feed.post/3n4vqurwtfk22": "2026-12-18T04:19:31+00:00",
+  "beat_den_benedetto|at://did:plc:gj7ikdemlrvserzx6d2fn6k6/app.bsky.feed.post/3n4vqyf2hes22": "2026-12-18T04:19:31+00:00",
+  "beat_den_benedetto|at://did:plc:gj7ikdemlrvserzx6d2fn6k6/app.bsky.feed.post/3n4vr225khs22": "2026-12-18T04:19:31+00:00",
+  "beat_den_benedetto|at://did:plc:gj7ikdemlrvserzx6d2fn6k6/app.bsky.feed.post/3n4vr4qym5s22": "2026-12-18T04:19:31+00:00",
+  "beat_den_benedetto|at://did:plc:gj7ikdemlrvserzx6d2fn6k6/app.bsky.feed.post/3n4vrbfwf2222": "2026-12-18T04:19:31+00:00",
+  "beat_den_benedetto|at://did:plc:gj7ikdemlrvserzx6d2fn6k6/app.bsky.feed.post/3n4vrecqiyc22": "2026-12-18T04:19:31+00:00",
+  "beat_den_benedetto|at://did:plc:gj7ikdemlrvserzx6d2fn6k6/app.bsky.feed.post/3n4vrhrbarc22": "2026-12-18T04:19:31+00:00",
+  "beat_den_benedetto|at://did:plc:gj7ikdemlrvserzx6d2fn6k6/app.bsky.feed.post/3n4vu53xj6s22": "2026-12-18T04:19:31+00:00",
+  "beat_den_benedetto|at://did:plc:gj7ikdemlrvserzx6d2fn6k6/app.bsky.feed.post/3n4vx5o36js22": "2026-12-18T04:19:31+00:00",
+  "beat_den_benedetto|at://did:plc:gj7ikdemlrvserzx6d2fn6k6/app.bsky.feed.post/3n4vxqd555s22": "2026-12-18T04:19:31+00:00",
+  "beat_den_benedetto|at://did:plc:gj7ikdemlrvserzx6d2fn6k6/app.bsky.feed.post/3n4vyvopmnc22": "2026-12-18T04:19:31+00:00",
+  "beat_den_benedetto|at://did:plc:gj7ikdemlrvserzx6d2fn6k6/app.bsky.feed.post/3n4vzhv5cvc22": "2026-12-18T04:19:31+00:00",
+  "beat_den_benedetto|at://did:plc:gj7ikdemlrvserzx6d2fn6k6/app.bsky.feed.post/3n4w34cdl5222": "2026-12-18T04:19:31+00:00",
+  "beat_den_benedetto|at://did:plc:gj7ikdemlrvserzx6d2fn6k6/app.bsky.feed.post/3n4w3hd3yms22": "2026-12-18T04:19:31+00:00",
+  "beat_den_benedetto|at://did:plc:gj7ikdemlrvserzx6d2fn6k6/app.bsky.feed.post/3n4w3kafdus22": "2026-12-18T04:19:31+00:00",
+  "beat_den_benedetto|at://did:plc:gj7ikdemlrvserzx6d2fn6k6/app.bsky.feed.post/3n4w42psxuc22": "2026-12-18T04:19:31+00:00",
+  "beat_den_benedetto|at://did:plc:gj7ikdemlrvserzx6d2fn6k6/app.bsky.feed.post/3n4w4k5wohs22": "2026-12-18T04:19:31+00:00",
+  "beat_den_benedetto|at://did:plc:gj7ikdemlrvserzx6d2fn6k6/app.bsky.feed.post/3n4w5dkhvjs22": "2026-12-18T04:19:31+00:00",
   "beat_det_sankofa|at://did:plc:ozrhqae34vzv6mso2hsym65i/app.bsky.feed.post/3n4niyczdw22o": "2026-12-15T13:06:56+00:00",
   "beat_det_sankofa|at://did:plc:ozrhqae34vzv6mso2hsym65i/app.bsky.feed.post/3n4njkrbiss2o": "2026-12-15T13:06:56+00:00",
   "beat_det_sankofa|at://did:plc:ozrhqae34vzv6mso2hsym65i/app.bsky.feed.post/3n4nklper7c2q": "2026-12-15T13:06:56+00:00",
@@ -1237,6 +1238,11 @@
   "beat_ind_agness|at://did:plc:6ahv2jk7wea2fql74oiisng6/app.bsky.feed.post/3n4tjubbz4c2e": "2026-12-17T03:28:25+00:00",
   "beat_ind_agness|at://did:plc:6ahv2jk7wea2fql74oiisng6/app.bsky.feed.post/3n4tsbzwq622s": "2026-12-17T16:44:22+00:00",
   "beat_ind_agness|at://did:plc:6ahv2jk7wea2fql74oiisng6/app.bsky.feed.post/3n4vnlx3efk2q": "2026-12-17T23:57:30+00:00",
+  "beat_ind_agness|at://did:plc:6ahv2jk7wea2fql74oiisng6/app.bsky.feed.post/3n4vpplvulc2c": "2026-12-18T04:19:31+00:00",
+  "beat_ind_agness|at://did:plc:6ahv2jk7wea2fql74oiisng6/app.bsky.feed.post/3n4vsofqg6k2f": "2026-12-18T04:19:31+00:00",
+  "beat_ind_agness|at://did:plc:6ahv2jk7wea2fql74oiisng6/app.bsky.feed.post/3n4vueef44k2z": "2026-12-18T04:19:31+00:00",
+  "beat_ind_agness|at://did:plc:6ahv2jk7wea2fql74oiisng6/app.bsky.feed.post/3n4vwj22uwc2f": "2026-12-18T04:19:31+00:00",
+  "beat_ind_agness|at://did:plc:6ahv2jk7wea2fql74oiisng6/app.bsky.feed.post/3n4vxfallk22d": "2026-12-18T04:19:31+00:00",
   "beat_ind_dopirak|at://did:plc:fnncdwwdgq3tngihtxq36ohv/app.bsky.feed.post/3n2x2orsuxs2d": "2026-12-16T06:30:49+00:00",
   "beat_ind_dopirak|at://did:plc:fnncdwwdgq3tngihtxq36ohv/app.bsky.feed.post/3n2x2s4dn2c2d": "2026-12-16T06:30:49+00:00",
   "beat_ind_dopirak|at://did:plc:fnncdwwdgq3tngihtxq36ohv/app.bsky.feed.post/3n2x5enxkjs2d": "2026-12-16T06:30:49+00:00",
@@ -1273,6 +1279,9 @@
   "beat_ind_dopirak|at://did:plc:fnncdwwdgq3tngihtxq36ohv/app.bsky.feed.post/3n4tcinf3rs2s": "2026-12-17T03:28:25+00:00",
   "beat_ind_dopirak|at://did:plc:fnncdwwdgq3tngihtxq36ohv/app.bsky.feed.post/3n4tlhqofw22s": "2026-12-17T16:44:22+00:00",
   "beat_ind_dopirak|at://did:plc:fnncdwwdgq3tngihtxq36ohv/app.bsky.feed.post/3n4uxzxcsr22s": "2026-12-17T20:49:39+00:00",
+  "beat_ind_dopirak|at://did:plc:fnncdwwdgq3tngihtxq36ohv/app.bsky.feed.post/3n4vsqw2hfc2s": "2026-12-18T04:19:31+00:00",
+  "beat_ind_dopirak|at://did:plc:fnncdwwdgq3tngihtxq36ohv/app.bsky.feed.post/3n4vsx5j2kk2s": "2026-12-18T04:19:31+00:00",
+  "beat_ind_dopirak|at://did:plc:fnncdwwdgq3tngihtxq36ohv/app.bsky.feed.post/3n4vt2ljnqc2s": "2026-12-18T04:19:31+00:00",
   "beat_mem_brown|at://did:plc:vvcbla2mkahsoyo3r46ajnra/app.bsky.feed.post/3myd4haquls22": "2026-12-16T06:30:49+00:00",
   "beat_mem_brown|at://did:plc:vvcbla2mkahsoyo3r46ajnra/app.bsky.feed.post/3mymvvkdk4c2p": "2026-12-16T06:30:49+00:00",
   "beat_mem_brown|at://did:plc:vvcbla2mkahsoyo3r46ajnra/app.bsky.feed.post/3mymwng4z2s2p": "2026-12-16T06:30:49+00:00",
@@ -1333,6 +1342,28 @@
   "beat_phi_aaronson|at://did:plc:rrh5me656wmncolysevqhc4y/app.bsky.feed.post/3n4vj6goghk2d": "2026-12-17T23:57:30+00:00",
   "beat_phi_aaronson|at://did:plc:rrh5me656wmncolysevqhc4y/app.bsky.feed.post/3n4vmapbppc2h": "2026-12-17T23:57:30+00:00",
   "beat_phi_aaronson|at://did:plc:rrh5me656wmncolysevqhc4y/app.bsky.feed.post/3n4vn7dxu7s2t": "2026-12-17T23:57:30+00:00",
+  "beat_phi_aaronson|at://did:plc:rrh5me656wmncolysevqhc4y/app.bsky.feed.post/3n4vpfyihpc2t": "2026-12-18T04:19:31+00:00",
+  "beat_phi_aaronson|at://did:plc:rrh5me656wmncolysevqhc4y/app.bsky.feed.post/3n4vpk3smhc2t": "2026-12-18T04:19:31+00:00",
+  "beat_phi_aaronson|at://did:plc:rrh5me656wmncolysevqhc4y/app.bsky.feed.post/3n4vprrfbyk2t": "2026-12-18T04:19:31+00:00",
+  "beat_phi_aaronson|at://did:plc:rrh5me656wmncolysevqhc4y/app.bsky.feed.post/3n4vqbofink2t": "2026-12-18T04:19:31+00:00",
+  "beat_phi_aaronson|at://did:plc:rrh5me656wmncolysevqhc4y/app.bsky.feed.post/3n4vqv6sbg22t": "2026-12-18T04:19:31+00:00",
+  "beat_phi_aaronson|at://did:plc:rrh5me656wmncolysevqhc4y/app.bsky.feed.post/3n4vsei3vjs2t": "2026-12-18T04:19:31+00:00",
+  "beat_phi_aaronson|at://did:plc:rrh5me656wmncolysevqhc4y/app.bsky.feed.post/3n4vslyfrpc2t": "2026-12-18T04:19:31+00:00",
+  "beat_phi_aaronson|at://did:plc:rrh5me656wmncolysevqhc4y/app.bsky.feed.post/3n4vtqkmcrc2t": "2026-12-18T04:19:31+00:00",
+  "beat_phi_aaronson|at://did:plc:rrh5me656wmncolysevqhc4y/app.bsky.feed.post/3n4vu5sbfw22t": "2026-12-18T04:19:31+00:00",
+  "beat_phi_aaronson|at://did:plc:rrh5me656wmncolysevqhc4y/app.bsky.feed.post/3n4vujj6rwk2t": "2026-12-18T04:19:31+00:00",
+  "beat_phi_aaronson|at://did:plc:rrh5me656wmncolysevqhc4y/app.bsky.feed.post/3n4vuyikynk2t": "2026-12-18T04:19:31+00:00",
+  "beat_phi_aaronson|at://did:plc:rrh5me656wmncolysevqhc4y/app.bsky.feed.post/3n4vw55lmjk2t": "2026-12-18T04:19:31+00:00",
+  "beat_phi_aaronson|at://did:plc:rrh5me656wmncolysevqhc4y/app.bsky.feed.post/3n4vwr5izuk2t": "2026-12-18T04:19:31+00:00",
+  "beat_phi_aaronson|at://did:plc:rrh5me656wmncolysevqhc4y/app.bsky.feed.post/3n4vwxgbyis2t": "2026-12-18T04:19:31+00:00",
+  "beat_phi_aaronson|at://did:plc:rrh5me656wmncolysevqhc4y/app.bsky.feed.post/3n4vx444lb22t": "2026-12-18T04:19:31+00:00",
+  "beat_phi_aaronson|at://did:plc:rrh5me656wmncolysevqhc4y/app.bsky.feed.post/3n4vxf6ood22h": "2026-12-18T04:19:31+00:00",
+  "beat_phi_aaronson|at://did:plc:rrh5me656wmncolysevqhc4y/app.bsky.feed.post/3n4vyaxqopk2h": "2026-12-18T04:19:31+00:00",
+  "beat_phi_aaronson|at://did:plc:rrh5me656wmncolysevqhc4y/app.bsky.feed.post/3n4vyehxjws2h": "2026-12-18T04:19:31+00:00",
+  "beat_phi_aaronson|at://did:plc:rrh5me656wmncolysevqhc4y/app.bsky.feed.post/3n4vygt6w322h": "2026-12-18T04:19:31+00:00",
+  "beat_phi_aaronson|at://did:plc:rrh5me656wmncolysevqhc4y/app.bsky.feed.post/3n4w2gjxs3c2h": "2026-12-18T04:19:31+00:00",
+  "beat_phi_aaronson|at://did:plc:rrh5me656wmncolysevqhc4y/app.bsky.feed.post/3n4w2sf5ob22h": "2026-12-18T04:19:31+00:00",
+  "beat_phi_aaronson|at://did:plc:rrh5me656wmncolysevqhc4y/app.bsky.feed.post/3n4w4infs3k24": "2026-12-18T04:19:31+00:00",
   "beat_phi_mizell|at://did:plc:hl273o7bfegotspjc5dqfzmq/app.bsky.feed.post/3n4jf274dt226": "2026-12-17T16:44:22+00:00",
   "beat_phi_mizell|at://did:plc:hl273o7bfegotspjc5dqfzmq/app.bsky.feed.post/3n4jf65xifk26": "2026-12-17T16:44:22+00:00",
   "beat_phi_mizell|at://did:plc:hl273o7bfegotspjc5dqfzmq/app.bsky.feed.post/3n4jf7ig3yc26": "2026-12-17T16:44:22+00:00",
@@ -1357,6 +1388,22 @@
   "beat_phi_mizell|at://did:plc:hl273o7bfegotspjc5dqfzmq/app.bsky.feed.post/3n4uudecfyc2u": "2026-12-17T16:44:22+00:00",
   "beat_phi_mizell|at://did:plc:hl273o7bfegotspjc5dqfzmq/app.bsky.feed.post/3n4vj77abwc23": "2026-12-17T23:57:30+00:00",
   "beat_phi_mizell|at://did:plc:hl273o7bfegotspjc5dqfzmq/app.bsky.feed.post/3n4vnbjrfu223": "2026-12-17T23:57:30+00:00",
+  "beat_phi_mizell|at://did:plc:hl273o7bfegotspjc5dqfzmq/app.bsky.feed.post/3n4vpmvlf6227": "2026-12-18T04:19:31+00:00",
+  "beat_phi_mizell|at://did:plc:hl273o7bfegotspjc5dqfzmq/app.bsky.feed.post/3n4vppcnqyk27": "2026-12-18T04:19:31+00:00",
+  "beat_phi_mizell|at://did:plc:hl273o7bfegotspjc5dqfzmq/app.bsky.feed.post/3n4vpr7n3es27": "2026-12-18T04:19:31+00:00",
+  "beat_phi_mizell|at://did:plc:hl273o7bfegotspjc5dqfzmq/app.bsky.feed.post/3n4vqe2jujc27": "2026-12-18T04:19:31+00:00",
+  "beat_phi_mizell|at://did:plc:hl273o7bfegotspjc5dqfzmq/app.bsky.feed.post/3n4vqu5ztmc27": "2026-12-18T04:19:31+00:00",
+  "beat_phi_mizell|at://did:plc:hl273o7bfegotspjc5dqfzmq/app.bsky.feed.post/3n4vrkuydys27": "2026-12-18T04:19:31+00:00",
+  "beat_phi_mizell|at://did:plc:hl273o7bfegotspjc5dqfzmq/app.bsky.feed.post/3n4vsmxdas227": "2026-12-18T04:19:31+00:00",
+  "beat_phi_mizell|at://did:plc:hl273o7bfegotspjc5dqfzmq/app.bsky.feed.post/3n4vu64b5ec27": "2026-12-18T04:19:31+00:00",
+  "beat_phi_mizell|at://did:plc:hl273o7bfegotspjc5dqfzmq/app.bsky.feed.post/3n4vul2c45s27": "2026-12-18T04:19:31+00:00",
+  "beat_phi_mizell|at://did:plc:hl273o7bfegotspjc5dqfzmq/app.bsky.feed.post/3n4vuyqbs4c27": "2026-12-18T04:19:31+00:00",
+  "beat_phi_mizell|at://did:plc:hl273o7bfegotspjc5dqfzmq/app.bsky.feed.post/3n4vviljzqs27": "2026-12-18T04:19:31+00:00",
+  "beat_phi_mizell|at://did:plc:hl273o7bfegotspjc5dqfzmq/app.bsky.feed.post/3n4vvrrt2i227": "2026-12-18T04:19:31+00:00",
+  "beat_phi_mizell|at://did:plc:hl273o7bfegotspjc5dqfzmq/app.bsky.feed.post/3n4vvtmlzv227": "2026-12-18T04:19:31+00:00",
+  "beat_phi_mizell|at://did:plc:hl273o7bfegotspjc5dqfzmq/app.bsky.feed.post/3n4vvz2jph227": "2026-12-18T04:19:31+00:00",
+  "beat_phi_mizell|at://did:plc:hl273o7bfegotspjc5dqfzmq/app.bsky.feed.post/3n4vwox55d227": "2026-12-18T04:19:31+00:00",
+  "beat_phi_mizell|at://did:plc:hl273o7bfegotspjc5dqfzmq/app.bsky.feed.post/3n4vx3wwqmk27": "2026-12-18T04:19:31+00:00",
   "beat_tor_lewenberg|at://did:plc:75ywphuamkbx76cq6efue5y5/app.bsky.feed.post/3n4nifzcw422k": "2026-12-15T13:06:56+00:00",
   "beat_tor_lewenberg|at://did:plc:75ywphuamkbx76cq6efue5y5/app.bsky.feed.post/3n4o6aqfgfc2b": "2026-12-15T13:06:56+00:00",
   "beat_tor_lewenberg|at://did:plc:75ywphuamkbx76cq6efue5y5/app.bsky.feed.post/3n4o6ljpe2c2b": "2026-12-15T13:06:56+00:00",
@@ -1414,6 +1461,8 @@
   "beat_tor_lewenberg|at://did:plc:75ywphuamkbx76cq6efue5y5/app.bsky.feed.post/3n4v5zztazs2s": "2026-12-17T20:49:39+00:00",
   "beat_tor_lewenberg|at://did:plc:75ywphuamkbx76cq6efue5y5/app.bsky.feed.post/3n4v6z7brmc2w": "2026-12-17T20:49:39+00:00",
   "beat_tor_lewenberg|at://did:plc:75ywphuamkbx76cq6efue5y5/app.bsky.feed.post/3n4vfvsur2c2n": "2026-12-17T23:57:30+00:00",
+  "beat_tor_lewenberg|at://did:plc:75ywphuamkbx76cq6efue5y5/app.bsky.feed.post/3n4vusdiwpc2u": "2026-12-18T04:19:31+00:00",
+  "beat_tor_lewenberg|at://did:plc:75ywphuamkbx76cq6efue5y5/app.bsky.feed.post/3n4vyo5mex22f": "2026-12-18T04:19:31+00:00",
   "bsky_fischer|at://did:plc:2rhvzlkjnnfizfcqtw325h4u/app.bsky.feed.post/3lmmv5hxxo223": "2026-12-16T06:30:49+00:00",
   "bsky_fischer|at://did:plc:2rhvzlkjnnfizfcqtw325h4u/app.bsky.feed.post/3lmpnwzbm5s2k": "2026-12-16T06:30:49+00:00",
   "bsky_fischer|at://did:plc:2rhvzlkjnnfizfcqtw325h4u/app.bsky.feed.post/3lmpojagbr22k": "2026-12-16T06:30:49+00:00",
@@ -1552,6 +1601,7 @@
   "bsky_keith_smith|at://did:plc:luofuy2uw7g4vsd2vbwidtel/app.bsky.feed.post/3n4v64qunts2c": "2026-12-17T20:49:39+00:00",
   "bsky_keith_smith|at://did:plc:luofuy2uw7g4vsd2vbwidtel/app.bsky.feed.post/3n4vg4xi7rk2c": "2026-12-17T23:57:30+00:00",
   "bsky_keith_smith|at://did:plc:luofuy2uw7g4vsd2vbwidtel/app.bsky.feed.post/3n4vk3zhq522c": "2026-12-17T23:57:30+00:00",
+  "bsky_keith_smith|at://did:plc:luofuy2uw7g4vsd2vbwidtel/app.bsky.feed.post/3n4vwoggzjk2c": "2026-12-18T04:19:31+00:00",
   "bsky_rotowire|at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4oko23czz2d": "2026-12-15T13:06:56+00:00",
   "bsky_rotowire|at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4olb6et6m2n": "2026-12-15T13:06:56+00:00",
   "bsky_rotowire|at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4oor4brdu2d": "2026-12-15T13:06:56+00:00",
@@ -1715,6 +1765,10 @@
   "bsky_rotowire|at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4vjknx2a62c": "2026-12-17T23:57:30+00:00",
   "bsky_rotowire|at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4vm24dwho26": "2026-12-17T23:57:30+00:00",
   "bsky_rotowire|at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4vn22fo742t": "2026-12-17T23:57:30+00:00",
+  "bsky_rotowire|at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4vp3bw6g22f": "2026-12-18T04:19:31+00:00",
+  "bsky_rotowire|at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4vyab3mcy24": "2026-12-18T04:19:31+00:00",
+  "bsky_rotowire|at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4vyxcnvws26": "2026-12-18T04:19:31+00:00",
+  "bsky_rotowire|at://did:plc:eq53tkcoi7ekg7ytlqwt7zcq/app.bsky.feed.post/3n4w4mswp5a2a": "2026-12-18T04:19:31+00:00",
   "bsky_scotto|at://did:plc:e3ktrbooe3mildj4hhwhsvtc/app.bsky.feed.post/3n2ygdrfvgs2b": "2026-12-16T06:30:49+00:00",
   "bsky_scotto|at://did:plc:e3ktrbooe3mildj4hhwhsvtc/app.bsky.feed.post/3n2z2vvgblk22": "2026-12-16T06:30:49+00:00",
   "bsky_scotto|at://did:plc:e3ktrbooe3mildj4hhwhsvtc/app.bsky.feed.post/3n2zs6rduvc2h": "2026-12-16T06:30:49+00:00",
@@ -1961,6 +2015,20 @@
   "bsky_sportsethos|at://did:plc:pjy44evqbyz2kpv6l5whtggl/app.bsky.feed.post/3n4vm7dm2ou2v": "2026-12-17T23:57:30+00:00",
   "bsky_sportsethos|at://did:plc:pjy44evqbyz2kpv6l5whtggl/app.bsky.feed.post/3n4vmtvbwri23": "2026-12-17T23:57:30+00:00",
   "bsky_sportsethos|at://did:plc:pjy44evqbyz2kpv6l5whtggl/app.bsky.feed.post/3n4vmvagfiy2m": "2026-12-17T23:57:30+00:00",
+  "bsky_sportsethos|at://did:plc:pjy44evqbyz2kpv6l5whtggl/app.bsky.feed.post/3n4vpfj5ckn2q": "2026-12-18T04:19:31+00:00",
+  "bsky_sportsethos|at://did:plc:pjy44evqbyz2kpv6l5whtggl/app.bsky.feed.post/3n4vxhmt4qp2x": "2026-12-18T04:19:31+00:00",
+  "bsky_sportsethos|at://did:plc:pjy44evqbyz2kpv6l5whtggl/app.bsky.feed.post/3n4vxl6tqt223": "2026-12-18T04:19:31+00:00",
+  "bsky_sportsethos|at://did:plc:pjy44evqbyz2kpv6l5whtggl/app.bsky.feed.post/3n4vxoealrs23": "2026-12-18T04:19:31+00:00",
+  "bsky_sportsethos|at://did:plc:pjy44evqbyz2kpv6l5whtggl/app.bsky.feed.post/3n4vxzqbifs23": "2026-12-18T04:19:31+00:00",
+  "bsky_sportsethos|at://did:plc:pjy44evqbyz2kpv6l5whtggl/app.bsky.feed.post/3n4vyel734x2a": "2026-12-18T04:19:31+00:00",
+  "bsky_sportsethos|at://did:plc:pjy44evqbyz2kpv6l5whtggl/app.bsky.feed.post/3n4vykbexst2v": "2026-12-18T04:19:31+00:00",
+  "bsky_sportsethos|at://did:plc:pjy44evqbyz2kpv6l5whtggl/app.bsky.feed.post/3n4vykpp56l23": "2026-12-18T04:19:31+00:00",
+  "bsky_sportsethos|at://did:plc:pjy44evqbyz2kpv6l5whtggl/app.bsky.feed.post/3n4vytmlxar2x": "2026-12-18T04:19:31+00:00",
+  "bsky_sportsethos|at://did:plc:pjy44evqbyz2kpv6l5whtggl/app.bsky.feed.post/3n4vyzrutwz2x": "2026-12-18T04:19:31+00:00",
+  "bsky_sportsethos|at://did:plc:pjy44evqbyz2kpv6l5whtggl/app.bsky.feed.post/3n4vzb67xlo2m": "2026-12-18T04:19:31+00:00",
+  "bsky_sportsethos|at://did:plc:pjy44evqbyz2kpv6l5whtggl/app.bsky.feed.post/3n4vziwh54k2x": "2026-12-18T04:19:31+00:00",
+  "bsky_sportsethos|at://did:plc:pjy44evqbyz2kpv6l5whtggl/app.bsky.feed.post/3n4vzunztw62q": "2026-12-18T04:19:31+00:00",
+  "bsky_sportsethos|at://did:plc:pjy44evqbyz2kpv6l5whtggl/app.bsky.feed.post/3n4w26v2l2m23": "2026-12-18T04:19:31+00:00",
   "bsky_stein|at://did:plc:igwnnfvmgtrxmgumffgkjfpa/app.bsky.feed.post/3mx43qfwauk2h": "2026-12-16T06:30:49+00:00",
   "bsky_stein|at://did:plc:igwnnfvmgtrxmgumffgkjfpa/app.bsky.feed.post/3mx5qvrjvmc2h": "2026-12-16T06:30:49+00:00",
   "bsky_stein|at://did:plc:igwnnfvmgtrxmgumffgkjfpa/app.bsky.feed.post/3mx5r2jmlyc2h": "2026-12-16T06:30:49+00:00",
@@ -2051,6 +2119,7 @@
   "espn_injuries|-63624:2026-12-17T20:35Z": "2026-12-17T20:49:39+00:00",
   "espn_injuries|-63695:2026-12-17T22:52Z": "2026-12-17T23:57:30+00:00",
   "espn_injuries|-63739:2026-12-17T23:29Z": "2026-12-17T23:57:30+00:00",
+  "espn_injuries|-63757:2026-12-18T04:01Z": "2026-12-18T04:19:31+00:00",
   "espn_injuries|532395:2026-08-24T20:23Z": "2026-12-16T06:30:49+00:00",
   "espn_injuries|532401:2026-08-26T20:04Z": "2026-12-16T06:30:49+00:00",
   "espn_injuries|532554:2026-09-11T16:03Z": "2026-12-16T06:30:49+00:00",
@@ -2254,6 +2323,8 @@
   "espn_injuries|544225:2026-12-17T23:18Z": "2026-12-17T23:57:30+00:00",
   "espn_injuries|544226:2026-12-17T23:19Z": "2026-12-17T23:57:30+00:00",
   "espn_injuries|544229:2026-12-17T23:27Z": "2026-12-17T23:57:30+00:00",
+  "espn_injuries|544235:2026-12-18T00:05Z": "2026-12-18T04:19:31+00:00",
+  "espn_injuries|544239:2026-12-18T03:38Z": "2026-12-18T04:19:31+00:00",
   "espn_news|42486659": "2026-12-17T03:28:25+00:00",
   "espn_news|44679680": "2026-12-16T23:31:11+00:00",
   "espn_news|49959975": "2026-12-17T20:49:39+00:00",
@@ -2490,6 +2561,26 @@
   "espn_news|50811668": "2026-12-17T20:49:39+00:00",
   "espn_news|50812002": "2026-12-17T23:57:30+00:00",
   "espn_news|50812099": "2026-12-17T23:57:30+00:00",
+  "espn_news|50812599": "2026-12-18T04:19:31+00:00",
+  "espn_news|50813751": "2026-12-18T04:19:31+00:00",
+  "espn_news|50813758": "2026-12-18T04:19:31+00:00",
+  "espn_news|50813789": "2026-12-18T04:19:31+00:00",
+  "espn_news|50814299": "2026-12-18T04:19:31+00:00",
+  "espn_news|50814303": "2026-12-18T04:19:31+00:00",
+  "espn_news|50814413": "2026-12-18T04:19:31+00:00",
+  "espn_news|50814514": "2026-12-18T04:19:31+00:00",
+  "espn_news|50814608": "2026-12-18T04:19:31+00:00",
+  "espn_news|50814648": "2026-12-18T04:19:31+00:00",
+  "espn_news|50814663": "2026-12-18T04:19:31+00:00",
+  "espn_news|50814737": "2026-12-18T04:19:31+00:00",
+  "espn_news|50815020": "2026-12-18T04:19:31+00:00",
+  "espn_news|50815153": "2026-12-18T04:19:31+00:00",
+  "espn_news|50815230": "2026-12-18T04:19:31+00:00",
+  "espn_news|50815232": "2026-12-18T04:19:31+00:00",
+  "espn_news|50815328": "2026-12-18T04:19:31+00:00",
+  "espn_news|50815358": "2026-12-18T04:19:31+00:00",
+  "espn_news|50815360": "2026-12-18T04:19:31+00:00",
+  "espn_news|50815376": "2026-12-18T04:19:31+00:00",
   "rotowire_rss|nba543711": "2026-12-15T13:06:56+00:00",
   "rotowire_rss|nba543722": "2026-12-15T13:06:56+00:00",
   "rotowire_rss|nba543724": "2026-12-15T13:06:56+00:00",
@@ -2529,7 +2620,11 @@
   "rotowire_rss|nba544206": "2026-12-17T23:57:30+00:00",
   "rotowire_rss|nba544207": "2026-12-17T23:57:30+00:00",
   "rotowire_rss|nba544220": "2026-12-17T23:57:30+00:00",
-  "rotowire_rss|nba544230": "2026-12-17T23:57:30+00:00"
+  "rotowire_rss|nba544230": "2026-12-17T23:57:30+00:00",
+  "rotowire_rss|nba544235": "2026-12-18T04:19:31+00:00",
+  "rotowire_rss|nba544237": "2026-12-18T04:19:31+00:00",
+  "rotowire_rss|nba544238": "2026-12-18T04:19:31+00:00",
+  "rotowire_rss|nba544241": "2026-12-18T04:19:31+00:00"
  },
  "sent": {
   "jalen green|401910126|nmu_start": "2026-12-17T03:28:26+00:00",
@@ -2537,7 +2632,6 @@
   "luka doncic|401910129|nmu_usage": "2026-12-17T03:28:26+00:00",
   "michael porter|401910126|nmu_start": "2026-12-17T03:28:26+00:00",
   "news|IND|QUESTIONABLE|2026-12-16|update-steph-curry-was-added-to": "2026-12-16T17:30:14+00:00",
-  "news|IND|STARTING|2026-12-13|pacers-are-now-1015-to-start": "2026-12-14T01:56:44+00:00",
   "news|collin murrayboyles|OUT|2026-12-16": "2026-12-16T23:31:13+00:00",
   "news|dean wade|OUT|2026-12-14": "2026-12-14T16:54:16+00:00",
   "news|grant nelson|OUT|2026-12-14": "2026-12-14T16:54:16+00:00",
@@ -2550,10 +2644,8 @@
   "news|jaylin williams|NEWS|2026-12-17": "2026-12-17T23:57:32+00:00",
   "news|jrue holiday|DOUBTFUL|2026-12-16": "2026-12-16T23:31:13+00:00",
   "news|jrue holiday|OUT|2026-12-17": "2026-12-17T23:57:32+00:00",
-  "news|karlo matkovic|OUT|2026-12-13": "2026-12-14T01:56:44+00:00",
   "news|karlo matkovic|OUT|2026-12-17": "2026-12-17T20:49:40+00:00",
   "news|kawhi leonard|OUT|2026-12-17": "2026-12-17T20:49:40+00:00",
-  "news|luka doncic|OUT|2026-12-13": "2026-12-14T01:56:44+00:00",
   "news|nate ament|DOUBTFUL|2026-12-17": "2026-12-17T23:57:32+00:00",
   "news|quinten post|DOUBTFUL|2026-12-17": "2026-12-17T23:57:32+00:00",
   "news|tyrese haliburton|NEWS|2026-12-16": "2026-12-16T23:31:13+00:00",
@@ -2564,7 +2656,8 @@
   "stocks|2026-12-14": "2026-12-15T02:35:33+00:00",
   "stocks|2026-12-15": "2026-12-16T02:36:37+00:00",
   "stocks|2026-12-16": "2026-12-16T17:32:09+00:00",
-  "stocks|2026-12-17": "2026-12-17T13:42:59+00:00"
+  "stocks|2026-12-17": "2026-12-17T13:42:59+00:00",
+  "trevon brazile|401910132|nmu_start": "2026-12-18T04:19:32+00:00"
  },
  "team_starters": {
   "BKN": {
@@ -2602,7 +2695,7 @@
    ]
   },
   "DEN": {
-   "game": "401910116",
+   "game": "401910132",
    "prev_starters": [
     "aaron gordon",
     "cameron johnson",
@@ -2611,8 +2704,8 @@
     "christian braun"
    ],
    "starters": [
-    "aaron gordon",
     "cameron johnson",
+    "trevon brazile",
     "nikola jokic",
     "jamal murray",
     "christian braun"
