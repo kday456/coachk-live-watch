@@ -215,13 +215,6 @@
     "espn_injuries": "2026-11-29T17:21:00+00:00"
    }
   },
-  "cade cunningham|OUT|2026-11-28": {
-   "first_src": "espn_injuries",
-   "first_ts": "2026-11-28T16:14:00+00:00",
-   "seen": {
-    "espn_injuries": "2026-11-28T16:14:00+00:00"
-   }
-  },
   "cade cunningham|OUT|2026-11-30": {
    "first_src": "espn_injuries",
    "first_ts": "2026-11-30T18:20:00+00:00",
@@ -332,14 +325,6 @@
    "first_ts": "2026-12-15T01:06:00+00:00",
    "seen": {
     "espn_injuries": "2026-12-15T01:06:00+00:00"
-   }
-  },
-  "damian lillard|OUT|2026-11-28": {
-   "first_src": "espn_injuries",
-   "first_ts": "2026-11-28T16:13:00+00:00",
-   "seen": {
-    "bsky_sportsethos": "2026-11-29T01:08:58+00:00",
-    "espn_injuries": "2026-11-28T16:13:00+00:00"
    }
   },
   "damian lillard|OUT|2026-11-30": {
@@ -487,14 +472,6 @@
    "first_ts": "2026-12-18T04:44:00+00:00",
    "seen": {
     "espn_injuries": "2026-12-18T04:44:00+00:00"
-   }
-  },
-  "dominick barlow|OUT|2026-11-28": {
-   "first_src": "bsky_sportsethos",
-   "first_ts": "2026-11-28T19:04:32+00:00",
-   "seen": {
-    "bsky_sportsethos": "2026-11-28T19:04:32+00:00",
-    "espn_injuries": "2026-11-28T19:17:00+00:00"
    }
   },
   "donovan clingan|OUT|2026-12-15": {
@@ -658,13 +635,6 @@
    "first_ts": "2026-12-17T14:49:00+00:00",
    "seen": {
     "espn_injuries": "2026-12-17T14:49:00+00:00"
-   }
-  },
-  "isaiah stewart|OUT|2026-11-28": {
-   "first_src": "espn_injuries",
-   "first_ts": "2026-11-28T16:11:00+00:00",
-   "seen": {
-    "espn_injuries": "2026-11-28T16:11:00+00:00"
    }
   },
   "ivica zubac|STARTING|2026-12-02": {
@@ -1379,15 +1349,6 @@
     "beat_phi_aaronson": "2026-11-29T00:30:57+00:00"
    }
   },
-  "kentavious caldwellpope|QUESTIONABLE|2026-11-28": {
-   "first_src": "beat_phi_aaronson",
-   "first_ts": "2026-11-28T19:00:52+00:00",
-   "seen": {
-    "beat_phi_aaronson": "2026-11-28T19:00:52+00:00",
-    "bsky_sportsethos": "2026-11-28T19:07:49+00:00",
-    "espn_injuries": "2026-11-28T19:21:00+00:00"
-   }
-  },
   "kentavious caldwellpope|STARTING|2026-12-02": {
    "first_src": "beat_phi_mizell",
    "first_ts": "2026-12-02T23:36:13+00:00",
@@ -1565,20 +1526,6 @@
    "first_ts": "2026-12-18T15:22:00+00:00",
    "seen": {
     "espn_injuries": "2026-12-18T15:22:00+00:00"
-   }
-  },
-  "mo bamba|OUT|2026-11-28": {
-   "first_src": "espn_injuries",
-   "first_ts": "2026-11-28T16:11:00+00:00",
-   "seen": {
-    "espn_injuries": "2026-11-28T16:11:00+00:00"
-   }
-  },
-  "moritz wagner|OUT|2026-11-28": {
-   "first_src": "espn_injuries",
-   "first_ts": "2026-11-28T18:05:00+00:00",
-   "seen": {
-    "espn_injuries": "2026-11-28T18:05:00+00:00"
    }
   },
   "moritz wagner|OUT|2026-11-29": {
@@ -2107,13 +2054,6 @@
    "first_ts": "2026-12-08T00:45:37+00:00",
    "seen": {
     "beat_ind_agness": "2026-12-08T00:45:37+00:00"
-   }
-  },
-  "tyrese haliburton|NEWS|2026-11-28": {
-   "first_src": "espn_injuries",
-   "first_ts": "2026-11-28T15:24:00+00:00",
-   "seen": {
-    "espn_injuries": "2026-11-28T15:24:00+00:00"
    }
   },
   "tyrese haliburton|NEWS|2026-12-07": {
