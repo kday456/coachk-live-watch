@@ -29,13 +29,6 @@
     "beat_den_benedetto": "2026-12-11T04:40:31+00:00"
    }
   },
-  "DET|OUT|2026-11-27|jb-our-guys-are-all-leaders": {
-   "first_src": "beat_det_sankofa",
-   "first_ts": "2026-11-28T03:15:01+00:00",
-   "seen": {
-    "beat_det_sankofa": "2026-11-28T03:15:01+00:00"
-   }
-  },
   "DET|OUT|2026-12-14|trey-murphy-bilateral-patellar-tendinopathy-injury": {
    "first_src": "beat_det_sankofa",
    "first_ts": "2026-12-14T18:05:02+00:00",
@@ -111,6 +104,13 @@
    "first_ts": "2026-12-18T01:42:29+00:00",
    "seen": {
     "beat_phi_aaronson": "2026-12-18T01:42:29+00:00"
+   }
+  },
+  "TOR|MINUTES LIMIT|2026-12-18|darko-confirms-that-cmb-came-in": {
+   "first_src": "beat_tor_lewenberg",
+   "first_ts": "2026-12-19T03:06:28+00:00",
+   "seen": {
+    "beat_tor_lewenberg": "2026-12-19T03:06:28+00:00"
    }
   },
   "TOR|OUT|2026-12-16|spurs-are-listing-wemby-glute-contusion": {
@@ -199,13 +199,6 @@
    "first_ts": "2026-12-15T01:04:03+00:00",
    "seen": {
     "beat_tor_lewenberg": "2026-12-15T01:04:03+00:00"
-   }
-  },
-  "bennedict mathurin|OUT|2026-11-27": {
-   "first_src": "espn_injuries",
-   "first_ts": "2026-11-28T01:22:00+00:00",
-   "seen": {
-    "espn_injuries": "2026-11-28T01:22:00+00:00"
    }
   },
   "bennedict mathurin|OUT|2026-11-29": {
@@ -593,6 +586,13 @@
     "bsky_sportsethos": "2026-12-06T17:57:10+00:00"
    }
   },
+  "immanuel quickley|NEWS|2026-12-18": {
+   "first_src": "espn_news",
+   "first_ts": "2026-12-19T03:04:31+00:00",
+   "seen": {
+    "espn_news": "2026-12-19T03:04:31+00:00"
+   }
+  },
   "immanuel quickley|OUT|2026-12-02": {
    "first_src": "espn_injuries",
    "first_ts": "2026-12-03T05:53:00+00:00",
@@ -651,13 +651,6 @@
    "first_ts": "2026-12-17T14:49:00+00:00",
    "seen": {
     "espn_injuries": "2026-12-17T14:49:00+00:00"
-   }
-  },
-  "isaiah stewart|OUT|2026-11-27": {
-   "first_src": "espn_injuries",
-   "first_ts": "2026-11-28T00:26:00+00:00",
-   "seen": {
-    "espn_injuries": "2026-11-28T00:26:00+00:00"
    }
   },
   "isaiah stewart|OUT|2026-11-28": {
@@ -761,11 +754,13 @@
     "espn_injuries": "2026-12-17T14:59:00+00:00"
    }
   },
-  "jakobe walter|OUT|2026-11-27": {
+  "jakob poeltl|OUT|2026-12-18": {
    "first_src": "espn_injuries",
-   "first_ts": "2026-11-28T02:34:00+00:00",
+   "first_ts": "2026-12-19T01:37:00+00:00",
    "seen": {
-    "espn_injuries": "2026-11-28T02:34:00+00:00"
+    "bsky_rotowire": "2026-12-19T01:37:26+00:00",
+    "bsky_sportsethos": "2026-12-19T01:39:39+00:00",
+    "espn_injuries": "2026-12-19T01:37:00+00:00"
    }
   },
   "jakobe walter|OUT|2026-11-28": {
@@ -853,6 +848,22 @@
    "first_ts": "2026-12-14T22:39:00+00:00",
    "seen": {
     "espn_injuries": "2026-12-14T22:39:00+00:00"
+   }
+  },
+  "jalen duren|OUT|2026-12-18": {
+   "first_src": "beat_det_sankofa",
+   "first_ts": "2026-12-19T00:49:29+00:00",
+   "seen": {
+    "beat_det_sankofa": "2026-12-19T00:49:29+00:00",
+    "bsky_rotowire": "2026-12-19T00:53:12+00:00",
+    "espn_injuries": "2026-12-19T03:30:00+00:00"
+   }
+  },
+  "jalen duren|STARTING|2026-12-18": {
+   "first_src": "beat_det_sankofa",
+   "first_ts": "2026-12-19T00:43:11+00:00",
+   "seen": {
+    "beat_det_sankofa": "2026-12-19T00:43:11+00:00"
    }
   },
   "jalen green|OUT|2026-12-03": {
@@ -1068,6 +1079,13 @@
    "first_ts": "2026-12-17T22:29:58+00:00",
    "seen": {
     "espn_news": "2026-12-17T22:29:58+00:00"
+   }
+  },
+  "jaylin williams|NEWS|2026-12-18": {
+   "first_src": "espn_injuries",
+   "first_ts": "2026-12-19T02:35:00+00:00",
+   "seen": {
+    "espn_injuries": "2026-12-19T02:35:00+00:00"
    }
   },
   "jaylin williams|OUT|2026-11-28": {
@@ -1506,6 +1524,14 @@
     "espn_injuries": "2026-12-03T05:42:00+00:00"
    }
   },
+  "matisse thybulle|OUT|2026-12-18": {
+   "first_src": "espn_injuries",
+   "first_ts": "2026-12-19T02:23:00+00:00",
+   "seen": {
+    "bsky_sportsethos": "2026-12-19T02:24:31+00:00",
+    "espn_injuries": "2026-12-19T02:23:00+00:00"
+   }
+  },
   "meleek thomas|OUT|2026-12-06": {
    "first_src": "espn_injuries",
    "first_ts": "2026-12-06T22:12:00+00:00",
@@ -1553,13 +1579,6 @@
    "first_ts": "2026-12-18T15:22:00+00:00",
    "seen": {
     "espn_injuries": "2026-12-18T15:22:00+00:00"
-   }
-  },
-  "mo bamba|OUT|2026-11-27": {
-   "first_src": "espn_injuries",
-   "first_ts": "2026-11-28T01:37:00+00:00",
-   "seen": {
-    "espn_injuries": "2026-11-28T01:37:00+00:00"
    }
   },
   "mo bamba|OUT|2026-11-28": {
@@ -1939,6 +1958,13 @@
     "espn_injuries": "2026-12-17T21:18:00+00:00"
    }
   },
+  "scottie barnes|OUT|2026-12-18": {
+   "first_src": "beat_tor_lewenberg",
+   "first_ts": "2026-12-19T02:54:23+00:00",
+   "seen": {
+    "beat_tor_lewenberg": "2026-12-19T02:54:23+00:00"
+   }
+  },
   "spencer jones|OUT|2026-11-29": {
    "first_src": "beat_den_benedetto",
    "first_ts": "2026-11-30T01:22:37+00:00",
@@ -2009,6 +2035,14 @@
     "beat_phi_aaronson": "2026-11-29T01:59:33+00:00"
    }
   },
+  "trevon brazile|OUT|2026-12-18": {
+   "first_src": "espn_injuries",
+   "first_ts": "2026-12-19T00:20:00+00:00",
+   "seen": {
+    "bsky_sportsethos": "2026-12-19T00:35:41+00:00",
+    "espn_injuries": "2026-12-19T00:20:00+00:00"
+   }
+  },
   "trevon brazile|STARTING|2026-12-17": {
    "first_src": "beat_den_benedetto",
    "first_ts": "2026-12-18T01:35:32+00:00",
@@ -2058,6 +2092,14 @@
     "bsky_rotowire": "2026-11-28T19:37:26+00:00",
     "espn_injuries": "2026-11-28T19:37:00+00:00",
     "rotowire_rss": "2026-11-28T11:37:00+00:00"
+   }
+  },
+  "tyler herro|OUT|2026-12-18": {
+   "first_src": "bsky_sportsethos",
+   "first_ts": "2026-12-19T00:08:20+00:00",
+   "seen": {
+    "bsky_sportsethos": "2026-12-19T00:08:20+00:00",
+    "espn_injuries": "2026-12-19T00:09:00+00:00"
    }
   },
   "tyrese haliburton|AVAILABLE|2026-11-30": {
@@ -2130,6 +2172,13 @@
    "seen": {
     "espn_injuries": "2026-12-16T22:27:00+00:00",
     "espn_news": "2026-12-17T03:11:00+00:00"
+   }
+  },
+  "tyrese haliburton|NEWS|2026-12-18": {
+   "first_src": "espn_injuries",
+   "first_ts": "2026-12-19T00:26:00+00:00",
+   "seen": {
+    "espn_injuries": "2026-12-19T00:26:00+00:00"
    }
   },
   "tyrese haliburton|OUT|2026-11-28": {
