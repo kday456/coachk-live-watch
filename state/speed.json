@@ -57,6 +57,13 @@
     "beat_det_sankofa": "2026-12-17T00:54:52+00:00"
    }
   },
+  "DET|STARTING|2026-12-20|greens-in-to-start-the-second": {
+   "first_src": "beat_det_sankofa",
+   "first_ts": "2026-12-21T01:47:41+00:00",
+   "seen": {
+    "beat_det_sankofa": "2026-12-21T01:47:41+00:00"
+   }
+  },
   "IND|DOUBTFUL|2026-12-07|antetokoumpo-is-now-doubtful-for-tonight": {
    "first_src": "beat_ind_agness",
    "first_ts": "2026-12-07T22:34:16+00:00",
@@ -484,13 +491,6 @@
     "beat_den_benedetto": "2026-12-03T01:57:41+00:00"
    }
   },
-  "deni avdija|OUT|2026-11-29": {
-   "first_src": "espn_injuries",
-   "first_ts": "2026-11-30T00:56:00+00:00",
-   "seen": {
-    "espn_injuries": "2026-11-30T00:56:00+00:00"
-   }
-  },
   "derrick jones|OUT|2026-12-17": {
    "first_src": "espn_injuries",
    "first_ts": "2026-12-18T04:44:00+00:00",
@@ -640,13 +640,6 @@
    "first_ts": "2026-12-03T01:41:09+00:00",
    "seen": {
     "beat_ind_agness": "2026-12-03T01:41:09+00:00"
-   }
-  },
-  "ja morant|NEWS|2026-11-29": {
-   "first_src": "espn_news",
-   "first_ts": "2026-11-29T23:47:38+00:00",
-   "seen": {
-    "espn_news": "2026-11-29T23:47:38+00:00"
    }
   },
   "ja morant|NEWS|2026-12-05": {
@@ -939,6 +932,14 @@
     "espn_injuries": "2026-12-05T22:07:00+00:00"
    }
   },
+  "javonte green|AVAILABLE|2026-12-20": {
+   "first_src": "bsky_sportsethos",
+   "first_ts": "2026-12-21T00:06:23+00:00",
+   "seen": {
+    "beat_det_sankofa": "2026-12-21T00:07:08+00:00",
+    "bsky_sportsethos": "2026-12-21T00:06:23+00:00"
+   }
+  },
   "javonte green|DOUBTFUL|2026-12-17": {
    "first_src": "bsky_sportsethos",
    "first_ts": "2026-12-17T21:57:30+00:00",
@@ -1017,13 +1018,6 @@
    "first_ts": "2026-12-20T21:20:10+00:00",
    "seen": {
     "beat_det_sankofa": "2026-12-20T21:20:10+00:00"
-   }
-  },
-  "jaylen brown|OUT|2026-11-29": {
-   "first_src": "rotowire_rss",
-   "first_ts": "2026-11-30T02:07:00+00:00",
-   "seen": {
-    "rotowire_rss": "2026-11-30T02:07:00+00:00"
    }
   },
   "jaylen brown|OUT|2026-11-30": {
@@ -1674,13 +1668,6 @@
     "beat_tor_lewenberg": "2026-12-20T22:14:17+00:00"
    }
   },
-  "nikola jokic|STARTING|2026-11-29": {
-   "first_src": "beat_den_benedetto",
-   "first_ts": "2026-11-30T00:13:02+00:00",
-   "seen": {
-    "beat_den_benedetto": "2026-11-30T00:13:02+00:00"
-   }
-  },
   "nikola jokic|STARTING|2026-12-02": {
    "first_src": "beat_den_benedetto",
    "first_ts": "2026-12-03T00:43:39+00:00",
@@ -1978,13 +1965,6 @@
     "rotowire_rss": "2026-12-20T11:05:00+00:00"
    }
   },
-  "spencer jones|OUT|2026-11-29": {
-   "first_src": "beat_den_benedetto",
-   "first_ts": "2026-11-30T01:22:37+00:00",
-   "seen": {
-    "beat_den_benedetto": "2026-11-30T01:22:37+00:00"
-   }
-  },
   "spencer jones|OUT|2026-11-30": {
    "first_src": "espn_injuries",
    "first_ts": "2026-11-30T18:32:00+00:00",
@@ -2053,6 +2033,7 @@
    "first_src": "espn_injuries",
    "first_ts": "2026-12-20T15:30:00+00:00",
    "seen": {
+    "beat_den_benedetto": "2026-12-21T01:14:09+00:00",
     "espn_injuries": "2026-12-20T15:30:00+00:00"
    }
   },
@@ -2104,6 +2085,15 @@
    "seen": {
     "bsky_sportsethos": "2026-12-19T00:08:20+00:00",
     "espn_injuries": "2026-12-19T00:09:00+00:00"
+   }
+  },
+  "tyler herro|OUT|2026-12-20": {
+   "first_src": "bsky_sportsethos",
+   "first_ts": "2026-12-21T00:03:23+00:00",
+   "seen": {
+    "bsky_rotowire": "2026-12-21T00:06:58+00:00",
+    "bsky_sportsethos": "2026-12-21T00:03:23+00:00",
+    "espn_injuries": "2026-12-21T00:06:00+00:00"
    }
   },
   "tyrese haliburton|AVAILABLE|2026-11-30": {
@@ -2235,13 +2225,6 @@
     "espn_injuries": "2026-12-18T20:04:00+00:00",
     "espn_news": "2026-12-18T20:16:55+00:00",
     "rotowire_rss": "2026-12-18T12:04:00+00:00"
-   }
-  },
-  "tyrese haliburton|PROBABLE|2026-11-29": {
-   "first_src": "rotowire_rss",
-   "first_ts": "2026-11-30T02:03:00+00:00",
-   "seen": {
-    "rotowire_rss": "2026-11-30T02:03:00+00:00"
    }
   },
   "tyrese haliburton|PROBABLE|2026-11-30": {
