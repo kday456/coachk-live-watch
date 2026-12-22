@@ -672,6 +672,21 @@
     "espn_news": "2026-12-20T02:01:40+00:00"
    }
   },
+  "ja morant|OUT|2026-12-21": {
+   "first_src": "espn_injuries",
+   "first_ts": "2026-12-22T02:27:00+00:00",
+   "seen": {
+    "bsky_rotowire": "2026-12-22T02:27:30+00:00",
+    "espn_injuries": "2026-12-22T02:27:00+00:00"
+   }
+  },
+  "ja morant|QUESTIONABLE|2026-12-21": {
+   "first_src": "bsky_rotowire",
+   "first_ts": "2026-12-22T02:13:53+00:00",
+   "seen": {
+    "bsky_rotowire": "2026-12-22T02:13:53+00:00"
+   }
+  },
   "jaime jaquez|OUT|2026-12-14": {
    "first_src": "espn_injuries",
    "first_ts": "2026-12-15T03:40:00+00:00",
@@ -1070,6 +1085,20 @@
    "seen": {
     "bsky_sportsethos": "2026-12-13T22:09:54+00:00",
     "espn_injuries": "2026-12-13T22:14:00+00:00"
+   }
+  },
+  "jaylen wells|DOUBTFUL|2026-12-21": {
+   "first_src": "bsky_rotowire",
+   "first_ts": "2026-12-22T02:33:05+00:00",
+   "seen": {
+    "bsky_rotowire": "2026-12-22T02:33:05+00:00"
+   }
+  },
+  "jaylen wells|NEWS|2026-12-21": {
+   "first_src": "espn_injuries",
+   "first_ts": "2026-12-22T07:22:00+00:00",
+   "seen": {
+    "espn_injuries": "2026-12-22T07:22:00+00:00"
    }
   },
   "jaylin williams|NEWS|2026-12-17": {
@@ -1911,6 +1940,13 @@
     "espn_injuries": "2026-12-03T21:05:00+00:00"
    }
   },
+  "robert williams|OUT|2026-12-21": {
+   "first_src": "espn_injuries",
+   "first_ts": "2026-12-22T02:29:00+00:00",
+   "seen": {
+    "espn_injuries": "2026-12-22T02:29:00+00:00"
+   }
+  },
   "rui hachimura|OUT|2026-12-17": {
    "first_src": "espn_injuries",
    "first_ts": "2026-12-18T04:44:00+00:00",
@@ -2291,6 +2327,13 @@
    "first_ts": "2026-12-19T09:42:00+00:00",
    "seen": {
     "rotowire_rss": "2026-12-19T09:42:00+00:00"
+   }
+  },
+  "walker kessler|NEWS|2026-12-21": {
+   "first_src": "espn_news",
+   "first_ts": "2026-12-22T05:46:43+00:00",
+   "seen": {
+    "espn_news": "2026-12-22T05:46:43+00:00"
    }
   },
   "zion williamson|OUT|2026-12-07": {
