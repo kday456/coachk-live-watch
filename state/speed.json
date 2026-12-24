@@ -162,6 +162,13 @@
     "espn_injuries": "2026-12-17T22:15:00+00:00"
    }
   },
+  "ace bailey|STARTING|2026-12-24": {
+   "first_src": "bsky_keith_smith",
+   "first_ts": "2026-12-24T16:30:30+00:00",
+   "seen": {
+    "bsky_keith_smith": "2026-12-24T16:30:30+00:00"
+   }
+  },
   "ajay mitchell|OUT|2026-12-19": {
    "first_src": "bsky_shams_mirror",
    "first_ts": "2026-12-19T19:08:54+00:00",
@@ -909,13 +916,6 @@
     "beat_det_sankofa": "2026-12-19T00:43:11+00:00"
    }
   },
-  "jalen green|OUT|2026-12-03": {
-   "first_src": "espn_news",
-   "first_ts": "2026-12-03T17:33:46+00:00",
-   "seen": {
-    "espn_news": "2026-12-03T17:33:46+00:00"
-   }
-  },
   "jalen green|STARTING|2026-12-12": {
    "first_src": "rotowire_rss",
    "first_ts": "2026-12-13T05:45:00+00:00",
@@ -1589,6 +1589,13 @@
     "espn_news": "2026-12-22T23:14:31+00:00"
    }
   },
+  "lebron james|OUT|2026-12-24": {
+   "first_src": "espn_injuries",
+   "first_ts": "2026-12-24T18:41:00+00:00",
+   "seen": {
+    "espn_injuries": "2026-12-24T18:41:00+00:00"
+   }
+  },
   "luka doncic|OUT|2026-12-09": {
    "first_src": "bsky_sportsethos",
    "first_ts": "2026-12-10T01:03:55+00:00",
@@ -1936,13 +1943,6 @@
     "rotowire_rss": "2026-12-21T04:47:00+00:00"
    }
   },
-  "peyton watson|NEWS|2026-12-03": {
-   "first_src": "espn_news",
-   "first_ts": "2026-12-03T17:52:38+00:00",
-   "seen": {
-    "espn_news": "2026-12-03T17:52:38+00:00"
-   }
-  },
   "peyton watson|OUT|2026-12-21": {
    "first_src": "espn_injuries",
    "first_ts": "2026-12-21T23:13:00+00:00",
@@ -1971,13 +1971,6 @@
    "first_ts": "2026-12-22T22:07:00+00:00",
    "seen": {
     "espn_injuries": "2026-12-22T22:07:00+00:00"
-   }
-  },
-  "quenton jackson|NEWS|2026-12-03": {
-   "first_src": "espn_injuries",
-   "first_ts": "2026-12-03T15:09:00+00:00",
-   "seen": {
-    "espn_injuries": "2026-12-03T15:09:00+00:00"
    }
   },
   "quenton jackson|OUT|2026-12-04": {
