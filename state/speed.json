@@ -974,13 +974,6 @@
     "bsky_sportsethos": "2026-12-06T22:06:40+00:00"
    }
   },
-  "jarrett allen|NEWS|2026-12-02": {
-   "first_src": "rotowire_rss",
-   "first_ts": "2026-12-03T07:33:00+00:00",
-   "seen": {
-    "rotowire_rss": "2026-12-03T07:33:00+00:00"
-   }
-  },
   "jarrett allen|NEWS|2026-12-03": {
    "first_src": "espn_news",
    "first_ts": "2026-12-04T03:54:40+00:00",
@@ -1399,6 +1392,13 @@
    "first_ts": "2026-12-15T04:40:00+00:00",
    "seen": {
     "rotowire_rss": "2026-12-15T04:40:00+00:00"
+   }
+  },
+  "karlanthony towns|NEWS|2026-12-24": {
+   "first_src": "espn_news",
+   "first_ts": "2026-12-24T11:52:11+00:00",
+   "seen": {
+    "espn_news": "2026-12-24T11:52:11+00:00"
    }
   },
   "karlo matkovic|OUT|2026-12-07": {
@@ -1869,6 +1869,13 @@
    "first_ts": "2026-12-18T08:13:00+00:00",
    "seen": {
     "rotowire_rss": "2026-12-18T08:13:00+00:00"
+   }
+  },
+  "pascal siakam|NEWS|2026-12-23": {
+   "first_src": "rotowire_rss",
+   "first_ts": "2026-12-24T04:52:00+00:00",
+   "seen": {
+    "rotowire_rss": "2026-12-24T04:52:00+00:00"
    }
   },
   "paul reed|DOUBTFUL|2026-12-17": {
@@ -2401,6 +2408,13 @@
     "espn_injuries": "2026-12-18T20:04:00+00:00",
     "espn_news": "2026-12-18T20:16:55+00:00",
     "rotowire_rss": "2026-12-18T12:04:00+00:00"
+   }
+  },
+  "tyrese haliburton|OUT|2026-12-24": {
+   "first_src": "espn_news",
+   "first_ts": "2026-12-24T13:24:23+00:00",
+   "seen": {
+    "espn_news": "2026-12-24T13:24:23+00:00"
    }
   },
   "tyrese haliburton|QUESTIONABLE|2026-12-11": {
