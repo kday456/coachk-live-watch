@@ -501,6 +501,13 @@
     "beat_phi_mizell": "2026-12-14T15:38:17+00:00"
    }
   },
+  "dean wade|STARTING|2026-12-22": {
+   "first_src": "rotowire_rss",
+   "first_ts": "2026-12-23T04:07:00+00:00",
+   "seen": {
+    "rotowire_rss": "2026-12-23T04:07:00+00:00"
+   }
+  },
   "demar derozan|STARTING|2026-12-02": {
    "first_src": "beat_den_benedetto",
    "first_ts": "2026-12-03T01:57:41+00:00",
@@ -816,6 +823,14 @@
     "espn_injuries": "2026-12-22T22:42:00+00:00"
    }
   },
+  "jakob poeltl|OUT|2026-12-23": {
+   "first_src": "espn_injuries",
+   "first_ts": "2026-12-23T23:39:00+00:00",
+   "seen": {
+    "bsky_sportsethos": "2026-12-23T23:39:24+00:00",
+    "espn_injuries": "2026-12-23T23:39:00+00:00"
+   }
+  },
   "jakobe walter|STARTING|2026-12-10": {
    "first_src": "beat_tor_lewenberg",
    "first_ts": "2026-12-11T00:36:19+00:00",
@@ -929,6 +944,7 @@
    "first_src": "rotowire_rss",
    "first_ts": "2026-12-23T10:36:00+00:00",
    "seen": {
+    "beat_det_sankofa": "2026-12-23T20:05:19+00:00",
     "bsky_rotowire": "2026-12-23T18:36:03+00:00",
     "bsky_sportsethos": "2026-12-23T18:33:04+00:00",
     "espn_injuries": "2026-12-23T18:36:00+00:00",
@@ -990,6 +1006,13 @@
    "first_ts": "2026-12-18T22:25:00+00:00",
    "seen": {
     "espn_injuries": "2026-12-18T22:25:00+00:00"
+   }
+  },
+  "jamison battle|OUT|2026-12-23": {
+   "first_src": "espn_injuries",
+   "first_ts": "2026-12-23T23:40:00+00:00",
+   "seen": {
+    "espn_injuries": "2026-12-23T23:40:00+00:00"
    }
   },
   "jarrett allen|AVAILABLE|2026-12-06": {
@@ -1249,7 +1272,8 @@
    "first_ts": "2026-12-23T17:17:29+00:00",
    "seen": {
     "beat_cle_cunningham": "2026-12-23T17:17:29+00:00",
-    "espn_injuries": "2026-12-23T17:26:00+00:00"
+    "espn_injuries": "2026-12-23T17:26:00+00:00",
+    "espn_news": "2026-12-23T23:41:55+00:00"
    }
   },
   "jerami grant|OUT|2026-12-08": {
@@ -1506,13 +1530,6 @@
     "espn_injuries": "2026-12-17T19:26:00+00:00",
     "espn_news": "2026-12-17T20:46:09+00:00",
     "rotowire_rss": "2026-12-17T11:27:00+00:00"
-   }
-  },
-  "kentavious caldwellpope|STARTING|2026-12-02": {
-   "first_src": "beat_phi_mizell",
-   "first_ts": "2026-12-02T23:36:13+00:00",
-   "seen": {
-    "beat_phi_mizell": "2026-12-02T23:36:13+00:00"
    }
   },
   "kris dunn|OUT|2026-12-17": {
@@ -1840,6 +1857,13 @@
     "espn_injuries": "2026-12-20T18:06:00+00:00"
    }
   },
+  "nate ament|OUT|2026-12-23": {
+   "first_src": "espn_injuries",
+   "first_ts": "2026-12-24T00:00:00+00:00",
+   "seen": {
+    "espn_injuries": "2026-12-24T00:00:00+00:00"
+   }
+  },
   "nate bittle|STARTING|2026-12-16": {
    "first_src": "beat_tor_lewenberg",
    "first_ts": "2026-12-17T01:14:47+00:00",
@@ -2142,14 +2166,6 @@
    "first_ts": "2026-12-15T04:48:00+00:00",
    "seen": {
     "rotowire_rss": "2026-12-15T04:48:00+00:00"
-   }
-  },
-  "scottie barnes|OUT|2026-12-02": {
-   "first_src": "beat_tor_lewenberg",
-   "first_ts": "2026-12-03T00:01:17+00:00",
-   "seen": {
-    "beat_tor_lewenberg": "2026-12-03T00:01:17+00:00",
-    "espn_injuries": "2026-12-03T05:54:00+00:00"
    }
   },
   "scottie barnes|OUT|2026-12-17": {
