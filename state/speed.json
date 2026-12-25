@@ -381,13 +381,6 @@
     "espn_injuries": "2026-12-15T01:06:00+00:00"
    }
   },
-  "damian lillard|OUT|2026-12-03": {
-   "first_src": "rotowire_rss",
-   "first_ts": "2026-12-04T05:07:00+00:00",
-   "seen": {
-    "rotowire_rss": "2026-12-04T05:07:00+00:00"
-   }
-  },
   "damian lillard|OUT|2026-12-04": {
    "first_src": "espn_injuries",
    "first_ts": "2026-12-05T01:06:00+00:00",
@@ -594,6 +587,13 @@
     "rotowire_rss": "2026-12-22T07:16:00+00:00"
    }
   },
+  "immanuel quickley|NEWS|2026-12-25": {
+   "first_src": "rotowire_rss",
+   "first_ts": "2026-12-25T08:22:00+00:00",
+   "seen": {
+    "rotowire_rss": "2026-12-25T08:22:00+00:00"
+   }
+  },
   "isaiah hartenstein|OUT|2026-12-13": {
    "first_src": "espn_injuries",
    "first_ts": "2026-12-13T19:23:00+00:00",
@@ -704,6 +704,13 @@
    "seen": {
     "bsky_sportsethos": "2026-12-23T18:18:02+00:00",
     "espn_injuries": "2026-12-23T18:19:00+00:00"
+   }
+  },
+  "ja morant|OUT|2026-12-25": {
+   "first_src": "espn_injuries",
+   "first_ts": "2026-12-25T15:43:00+00:00",
+   "seen": {
+    "espn_injuries": "2026-12-25T15:43:00+00:00"
    }
   },
   "ja morant|QUESTIONABLE|2026-12-21": {
@@ -975,18 +982,18 @@
     "espn_injuries": "2026-12-23T23:40:00+00:00"
    }
   },
+  "jamison battle|OUT|2026-12-25": {
+   "first_src": "espn_injuries",
+   "first_ts": "2026-12-25T15:56:00+00:00",
+   "seen": {
+    "espn_injuries": "2026-12-25T15:56:00+00:00"
+   }
+  },
   "jarrett allen|AVAILABLE|2026-12-06": {
    "first_src": "bsky_sportsethos",
    "first_ts": "2026-12-06T22:06:40+00:00",
    "seen": {
     "bsky_sportsethos": "2026-12-06T22:06:40+00:00"
-   }
-  },
-  "jarrett allen|NEWS|2026-12-03": {
-   "first_src": "espn_news",
-   "first_ts": "2026-12-04T03:54:40+00:00",
-   "seen": {
-    "espn_news": "2026-12-04T03:54:40+00:00"
    }
   },
   "jarrett allen|NEWS|2026-12-11": {
@@ -1252,6 +1259,14 @@
     "espn_news": "2026-12-22T23:14:31+00:00"
    }
   },
+  "joel embiid|OUT|2026-12-25": {
+   "first_src": "rotowire_rss",
+   "first_ts": "2026-12-25T08:11:00+00:00",
+   "seen": {
+    "espn_injuries": "2026-12-25T16:11:00+00:00",
+    "rotowire_rss": "2026-12-25T08:11:00+00:00"
+   }
+  },
   "joel embiid|STARTING|2026-12-17": {
    "first_src": "beat_phi_mizell",
    "first_ts": "2026-12-18T01:59:51+00:00",
@@ -1300,13 +1315,6 @@
    "first_ts": "2026-12-06T18:39:12+00:00",
    "seen": {
     "beat_ind_agness": "2026-12-06T18:39:12+00:00"
-   }
-  },
-  "josh green|OUT|2026-12-03": {
-   "first_src": "espn_injuries",
-   "first_ts": "2026-12-04T05:50:00+00:00",
-   "seen": {
-    "espn_injuries": "2026-12-04T05:50:00+00:00"
    }
   },
   "jrue holiday|DOUBTFUL|2026-12-16": {
@@ -1413,6 +1421,13 @@
    "first_ts": "2026-12-24T11:52:11+00:00",
    "seen": {
     "espn_news": "2026-12-24T11:52:11+00:00"
+   }
+  },
+  "karlanthony towns|NEWS|2026-12-25": {
+   "first_src": "espn_news",
+   "first_ts": "2026-12-25T17:05:06+00:00",
+   "seen": {
+    "espn_news": "2026-12-25T17:05:06+00:00"
    }
   },
   "karlo matkovic|OUT|2026-12-07": {
@@ -2530,6 +2545,13 @@
     "bsky_sportsethos": "2026-12-23T17:48:08+00:00",
     "espn_injuries": "2026-12-23T17:51:00+00:00",
     "rotowire_rss": "2026-12-23T09:51:00+00:00"
+   }
+  },
+  "zion williamson|OUT|2026-12-25": {
+   "first_src": "espn_injuries",
+   "first_ts": "2026-12-25T15:53:00+00:00",
+   "seen": {
+    "espn_injuries": "2026-12-25T15:53:00+00:00"
    }
   }
  }
