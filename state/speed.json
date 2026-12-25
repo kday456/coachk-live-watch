@@ -29,6 +29,13 @@
     "beat_den_benedetto": "2026-12-20T01:51:32+00:00"
    }
   },
+  "DEN|QUESTIONABLE|2026-12-24|stephen-curry-is-questionable-for-tomorrow": {
+   "first_src": "beat_den_benedetto",
+   "first_ts": "2026-12-25T00:42:59+00:00",
+   "seen": {
+    "beat_den_benedetto": "2026-12-25T00:42:59+00:00"
+   }
+  },
   "DEN|STARTING|2026-12-10|not-much-resistance-from-denvers-defense": {
    "first_src": "beat_den_benedetto",
    "first_ts": "2026-12-11T04:40:31+00:00",
@@ -265,13 +272,6 @@
     "espn_injuries": "2026-12-22T15:55:00+00:00"
    }
   },
-  "cade cunningham|OUT|2026-12-03": {
-   "first_src": "rotowire_rss",
-   "first_ts": "2026-12-04T02:19:00+00:00",
-   "seen": {
-    "rotowire_rss": "2026-12-04T02:19:00+00:00"
-   }
-  },
   "cade cunningham|OUT|2026-12-04": {
    "first_src": "espn_injuries",
    "first_ts": "2026-12-04T22:19:00+00:00",
@@ -493,6 +493,13 @@
    "seen": {
     "espn_injuries": "2026-12-24T23:30:00+00:00",
     "espn_news": "2026-12-24T23:40:16+00:00"
+   }
+  },
+  "demar derozan|OUT|2026-12-24": {
+   "first_src": "beat_den_benedetto",
+   "first_ts": "2026-12-25T01:02:49+00:00",
+   "seen": {
+    "beat_den_benedetto": "2026-12-25T01:02:49+00:00"
    }
   },
   "derrick jones|OUT|2026-12-17": {
@@ -1394,6 +1401,13 @@
     "rotowire_rss": "2026-12-15T04:40:00+00:00"
    }
   },
+  "karlanthony towns|NEWS|2026-12-23": {
+   "first_src": "rotowire_rss",
+   "first_ts": "2026-12-24T03:52:00+00:00",
+   "seen": {
+    "rotowire_rss": "2026-12-24T03:52:00+00:00"
+   }
+  },
   "karlanthony towns|NEWS|2026-12-24": {
    "first_src": "espn_news",
    "first_ts": "2026-12-24T11:52:11+00:00",
@@ -1652,7 +1666,18 @@
    "seen": {
     "bsky_hoopshype": "2026-12-23T15:30:02+00:00",
     "bsky_scotto": "2026-12-24T04:59:26+00:00",
-    "bsky_sportsethos": "2026-12-24T05:05:18+00:00"
+    "bsky_sportsethos": "2026-12-24T05:05:18+00:00",
+    "rotowire_rss": "2026-12-24T05:18:00+00:00"
+   }
+  },
+  "luka doncic|OUT|2026-12-24": {
+   "first_src": "bsky_shams_mirror",
+   "first_ts": "2026-12-25T01:05:18+00:00",
+   "seen": {
+    "bsky_rotowire": "2026-12-25T01:17:33+00:00",
+    "bsky_shams_mirror": "2026-12-25T01:05:18+00:00",
+    "bsky_sportsethos": "2026-12-25T01:08:12+00:00",
+    "espn_injuries": "2026-12-25T01:17:00+00:00"
    }
   },
   "matisse thybulle|OUT|2026-12-18": {
@@ -2172,6 +2197,13 @@
     "espn_injuries": "2026-12-17T00:06:00+00:00"
    }
   },
+  "spencer jones|OUT|2026-12-24": {
+   "first_src": "espn_injuries",
+   "first_ts": "2026-12-25T01:03:00+00:00",
+   "seen": {
+    "espn_injuries": "2026-12-25T01:03:00+00:00"
+   }
+  },
   "svi mykhailiuk|OUT|2026-12-05": {
    "first_src": "espn_injuries",
    "first_ts": "2026-12-06T00:07:00+00:00",
@@ -2214,6 +2246,13 @@
    "first_ts": "2026-12-22T15:56:00+00:00",
    "seen": {
     "espn_injuries": "2026-12-22T15:56:00+00:00"
+   }
+  },
+  "trevon brazile|OUT|2026-12-24": {
+   "first_src": "espn_injuries",
+   "first_ts": "2026-12-25T00:53:00+00:00",
+   "seen": {
+    "espn_injuries": "2026-12-25T00:53:00+00:00"
    }
   },
   "trevon brazile|STARTING|2026-12-17": {
