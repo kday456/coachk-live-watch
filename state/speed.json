@@ -106,6 +106,13 @@
     "beat_ind_agness": "2026-12-14T00:36:40+00:00"
    }
   },
+  "PHI|OUT|2026-12-25|grimes-with-a-quick-10-points": {
+   "first_src": "beat_phi_mizell",
+   "first_ts": "2026-12-25T22:20:38+00:00",
+   "seen": {
+    "beat_phi_mizell": "2026-12-25T22:20:38+00:00"
+   }
+  },
   "PHI|STARTING|2026-12-12|nick-nurse-said-he-told-his": {
    "first_src": "beat_phi_aaronson",
    "first_ts": "2026-12-13T03:51:00+00:00",
@@ -118,6 +125,13 @@
    "first_ts": "2026-12-18T01:42:29+00:00",
    "seen": {
     "beat_phi_aaronson": "2026-12-18T01:42:29+00:00"
+   }
+  },
+  "PHI|STARTING|2026-12-25|generally-not-a-winning-defensive-formula": {
+   "first_src": "beat_phi_mizell",
+   "first_ts": "2026-12-25T22:25:15+00:00",
+   "seen": {
+    "beat_phi_mizell": "2026-12-25T22:25:15+00:00"
    }
   },
   "TOR|MINUTES LIMIT|2026-12-18|darko-confirms-that-cmb-came-in": {
@@ -242,6 +256,13 @@
     "rotowire_rss": "2026-12-06T03:41:00+00:00"
    }
   },
+  "alex caruso|STARTING|2026-12-24": {
+   "first_src": "rotowire_rss",
+   "first_ts": "2026-12-25T04:46:00+00:00",
+   "seen": {
+    "rotowire_rss": "2026-12-25T04:46:00+00:00"
+   }
+  },
   "allen graves|NEWS|2026-12-07": {
    "first_src": "espn_news",
    "first_ts": "2026-12-07T18:54:35+00:00",
@@ -270,17 +291,6 @@
    "first_ts": "2026-12-22T15:55:00+00:00",
    "seen": {
     "espn_injuries": "2026-12-22T15:55:00+00:00"
-   }
-  },
-  "cade cunningham|OUT|2026-12-04": {
-   "first_src": "espn_injuries",
-   "first_ts": "2026-12-04T22:19:00+00:00",
-   "seen": {
-    "beat_det_sankofa": "2026-12-04T22:49:22+00:00",
-    "bsky_rotowire": "2026-12-04T22:19:04+00:00",
-    "bsky_sportsethos": "2026-12-04T22:53:28+00:00",
-    "espn_injuries": "2026-12-04T22:19:00+00:00",
-    "espn_news": "2026-12-04T23:08:04+00:00"
    }
   },
   "cade cunningham|OUT|2026-12-09": {
@@ -379,14 +389,6 @@
    "first_ts": "2026-12-15T01:06:00+00:00",
    "seen": {
     "espn_injuries": "2026-12-15T01:06:00+00:00"
-   }
-  },
-  "damian lillard|OUT|2026-12-04": {
-   "first_src": "espn_injuries",
-   "first_ts": "2026-12-05T01:06:00+00:00",
-   "seen": {
-    "bsky_sportsethos": "2026-12-05T01:08:25+00:00",
-    "espn_injuries": "2026-12-05T01:06:00+00:00"
    }
   },
   "damian lillard|OUT|2026-12-09": {
@@ -925,6 +927,15 @@
     "rotowire_rss": "2026-12-23T10:36:00+00:00"
    }
   },
+  "jalen duren|OUT|2026-12-25": {
+   "first_src": "bsky_sportsethos",
+   "first_ts": "2026-12-25T22:52:20+00:00",
+   "seen": {
+    "bsky_rotowire": "2026-12-25T22:58:51+00:00",
+    "bsky_sportsethos": "2026-12-25T22:52:20+00:00",
+    "espn_injuries": "2026-12-25T22:58:00+00:00"
+   }
+  },
   "jalen duren|STARTING|2026-12-18": {
    "first_src": "beat_det_sankofa",
    "first_ts": "2026-12-19T00:43:11+00:00",
@@ -1324,13 +1335,6 @@
    "seen": {
     "bsky_sportsethos": "2026-12-16T22:28:52+00:00",
     "espn_injuries": "2026-12-16T21:54:00+00:00"
-   }
-  },
-  "jrue holiday|OUT|2026-12-04": {
-   "first_src": "rotowire_rss",
-   "first_ts": "2026-12-05T01:00:00+00:00",
-   "seen": {
-    "rotowire_rss": "2026-12-05T01:00:00+00:00"
    }
   },
   "jrue holiday|OUT|2026-12-05": {
