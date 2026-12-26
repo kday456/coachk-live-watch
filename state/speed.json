@@ -1685,6 +1685,13 @@
     "espn_injuries": "2026-12-25T01:17:00+00:00"
    }
   },
+  "luka doncic|OUT|2026-12-26": {
+   "first_src": "espn_injuries",
+   "first_ts": "2026-12-26T16:30:00+00:00",
+   "seen": {
+    "espn_injuries": "2026-12-26T16:30:00+00:00"
+   }
+  },
   "matisse thybulle|OUT|2026-12-18": {
    "first_src": "espn_injuries",
    "first_ts": "2026-12-19T02:23:00+00:00",
@@ -1853,6 +1860,13 @@
    "first_ts": "2026-12-24T00:00:00+00:00",
    "seen": {
     "espn_injuries": "2026-12-24T00:00:00+00:00"
+   }
+  },
+  "nate ament|OUT|2026-12-26": {
+   "first_src": "espn_injuries",
+   "first_ts": "2026-12-26T16:33:00+00:00",
+   "seen": {
+    "espn_injuries": "2026-12-26T16:33:00+00:00"
    }
   },
   "nate bittle|STARTING|2026-12-16": {
@@ -2108,6 +2122,13 @@
     "bsky_sportsethos": "2026-12-25T21:01:29+00:00",
     "espn_injuries": "2026-12-25T20:34:00+00:00",
     "rotowire_rss": "2026-12-25T12:35:00+00:00"
+   }
+  },
+  "rui hachimura|OUT|2026-12-26": {
+   "first_src": "espn_injuries",
+   "first_ts": "2026-12-26T16:31:00+00:00",
+   "seen": {
+    "espn_injuries": "2026-12-26T16:31:00+00:00"
    }
   },
   "rui hachimura|STARTING|2026-12-18": {
@@ -2459,6 +2480,13 @@
    "first_ts": "2026-12-24T13:24:23+00:00",
    "seen": {
     "espn_news": "2026-12-24T13:24:23+00:00"
+   }
+  },
+  "tyrese haliburton|OUT|2026-12-26": {
+   "first_src": "beat_ind_agness",
+   "first_ts": "2026-12-26T18:32:05+00:00",
+   "seen": {
+    "beat_ind_agness": "2026-12-26T18:32:05+00:00"
    }
   },
   "tyrese haliburton|QUESTIONABLE|2026-12-11": {
