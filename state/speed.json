@@ -36,13 +36,6 @@
     "beat_den_benedetto": "2026-12-25T00:42:59+00:00"
    }
   },
-  "DEN|STARTING|2026-12-10|not-much-resistance-from-denvers-defense": {
-   "first_src": "beat_den_benedetto",
-   "first_ts": "2026-12-11T04:40:31+00:00",
-   "seen": {
-    "beat_den_benedetto": "2026-12-11T04:40:31+00:00"
-   }
-  },
   "DET|AVAILABLE|2026-12-27|jb-said-ausar-will-play-some": {
    "first_src": "beat_det_sankofa",
    "first_ts": "2026-12-27T22:51:28+00:00",
@@ -453,13 +446,6 @@
     "espn_injuries": "2026-12-16T22:51:00+00:00"
    }
   },
-  "damian lillard|DOUBTFUL|2026-12-10": {
-   "first_src": "rotowire_rss",
-   "first_ts": "2026-12-11T05:17:00+00:00",
-   "seen": {
-    "rotowire_rss": "2026-12-11T05:17:00+00:00"
-   }
-  },
   "damian lillard|DOUBTFUL|2026-12-11": {
    "first_src": "espn_injuries",
    "first_ts": "2026-12-12T01:16:00+00:00",
@@ -592,6 +578,13 @@
    "first_ts": "2026-12-30T19:45:00+00:00",
    "seen": {
     "espn_injuries": "2026-12-30T19:45:00+00:00"
+   }
+  },
+  "derrick jones|OUT|2026-12-31": {
+   "first_src": "espn_injuries",
+   "first_ts": "2027-01-01T05:22:00+00:00",
+   "seen": {
+    "espn_injuries": "2027-01-01T05:22:00+00:00"
    }
   },
   "dominick barlow|STARTING|2026-12-27": {
@@ -1175,13 +1168,6 @@
     "espn_injuries": "2026-12-26T22:59:00+00:00"
    }
   },
-  "jarrett allen|NEWS|2026-12-11": {
-   "first_src": "espn_news",
-   "first_ts": "2026-12-11T12:52:15+00:00",
-   "seen": {
-    "espn_news": "2026-12-11T12:52:15+00:00"
-   }
-  },
   "jarrett allen|NEWS|2026-12-27": {
    "first_src": "espn_news",
    "first_ts": "2026-12-28T03:30:37+00:00",
@@ -1540,13 +1526,6 @@
     "espn_injuries": "2026-12-16T21:54:00+00:00"
    }
   },
-  "jrue holiday|OUT|2026-12-10": {
-   "first_src": "espn_injuries",
-   "first_ts": "2026-12-11T04:17:00+00:00",
-   "seen": {
-    "espn_injuries": "2026-12-11T04:17:00+00:00"
-   }
-  },
   "jrue holiday|OUT|2026-12-11": {
    "first_src": "espn_injuries",
    "first_ts": "2026-12-12T01:18:00+00:00",
@@ -1816,6 +1795,13 @@
     "espn_injuries": "2026-12-30T21:51:00+00:00"
    }
   },
+  "kyle kuzma|OUT|2027-01-01": {
+   "first_src": "espn_injuries",
+   "first_ts": "2027-01-01T19:05:00+00:00",
+   "seen": {
+    "espn_injuries": "2027-01-01T19:05:00+00:00"
+   }
+  },
   "landry shamet|OUT|2026-12-18": {
    "first_src": "espn_injuries",
    "first_ts": "2026-12-18T22:49:00+00:00",
@@ -1851,13 +1837,6 @@
    "first_ts": "2026-12-31T20:07:00+00:00",
    "seen": {
     "espn_injuries": "2026-12-31T20:07:00+00:00"
-   }
-  },
-  "lauri markkanen|OUT|2026-12-10": {
-   "first_src": "bsky_sportsethos",
-   "first_ts": "2026-12-11T06:31:09+00:00",
-   "seen": {
-    "bsky_sportsethos": "2026-12-11T06:31:09+00:00"
    }
   },
   "lebron james|OUT|2026-12-22": {
@@ -1918,13 +1897,6 @@
     "bsky_rotowire": "2026-12-27T01:11:00+00:00",
     "bsky_sportsethos": "2026-12-27T01:02:47+00:00",
     "espn_injuries": "2026-12-27T01:11:00+00:00"
-   }
-  },
-  "luka doncic|OUT|2026-12-10": {
-   "first_src": "espn_injuries",
-   "first_ts": "2026-12-11T05:55:00+00:00",
-   "seen": {
-    "espn_injuries": "2026-12-11T05:55:00+00:00"
    }
   },
   "luka doncic|OUT|2026-12-13": {
@@ -2647,6 +2619,13 @@
    "first_ts": "2026-12-27T23:21:00+00:00",
    "seen": {
     "espn_injuries": "2026-12-27T23:21:00+00:00"
+   }
+  },
+  "shai gilgeousalexander|OUT|2026-12-31": {
+   "first_src": "bsky_sportsethos",
+   "first_ts": "2027-01-01T06:28:59+00:00",
+   "seen": {
+    "bsky_sportsethos": "2027-01-01T06:28:59+00:00"
    }
   },
   "spencer jones|OUT|2026-12-14": {
