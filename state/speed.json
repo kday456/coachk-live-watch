@@ -249,6 +249,13 @@
     "espn_injuries": "2026-12-28T15:28:00+00:00"
    }
   },
+  "ace bailey|OUT|2026-12-31": {
+   "first_src": "espn_injuries",
+   "first_ts": "2027-01-01T00:09:00+00:00",
+   "seen": {
+    "espn_injuries": "2027-01-01T00:09:00+00:00"
+   }
+  },
   "ace bailey|STARTING|2026-12-24": {
    "first_src": "bsky_keith_smith",
    "first_ts": "2026-12-24T16:30:30+00:00",
@@ -566,6 +573,13 @@
     "beat_den_benedetto": "2026-12-25T01:02:49+00:00"
    }
   },
+  "derik queen|STARTING|2026-12-30": {
+   "first_src": "rotowire_rss",
+   "first_ts": "2026-12-31T04:50:00+00:00",
+   "seen": {
+    "rotowire_rss": "2026-12-31T04:50:00+00:00"
+   }
+  },
   "derrick jones|OUT|2026-12-17": {
    "first_src": "espn_injuries",
    "first_ts": "2026-12-18T04:44:00+00:00",
@@ -625,13 +639,6 @@
     "espn_injuries": "2026-12-18T22:43:00+00:00"
    }
   },
-  "grant nelson|OUT|2026-12-10": {
-   "first_src": "espn_injuries",
-   "first_ts": "2026-12-11T02:40:00+00:00",
-   "seen": {
-    "espn_injuries": "2026-12-11T02:40:00+00:00"
-   }
-  },
   "grant nelson|OUT|2026-12-12": {
    "first_src": "espn_injuries",
    "first_ts": "2026-12-12T21:49:00+00:00",
@@ -651,6 +658,13 @@
    "first_ts": "2026-12-21T04:07:00+00:00",
    "seen": {
     "rotowire_rss": "2026-12-21T04:07:00+00:00"
+   }
+  },
+  "herbert jones|OUT|2026-12-31": {
+   "first_src": "espn_injuries",
+   "first_ts": "2027-01-01T00:23:00+00:00",
+   "seen": {
+    "espn_injuries": "2027-01-01T00:23:00+00:00"
    }
   },
   "immanuel quickley|NEWS|2026-12-18": {
@@ -957,13 +971,6 @@
     "espn_injuries": "2026-12-23T23:39:00+00:00"
    }
   },
-  "jakobe walter|STARTING|2026-12-10": {
-   "first_src": "beat_tor_lewenberg",
-   "first_ts": "2026-12-11T00:36:19+00:00",
-   "seen": {
-    "beat_tor_lewenberg": "2026-12-11T00:36:19+00:00"
-   }
-  },
   "jakobe walter|STARTING|2026-12-13": {
    "first_src": "beat_tor_lewenberg",
    "first_ts": "2026-12-13T20:08:54+00:00",
@@ -1198,13 +1205,6 @@
     "espn_injuries": "2026-12-17T22:07:00+00:00"
    }
   },
-  "javonte green|OUT|2026-12-10": {
-   "first_src": "espn_injuries",
-   "first_ts": "2026-12-11T03:25:00+00:00",
-   "seen": {
-    "espn_injuries": "2026-12-11T03:25:00+00:00"
-   }
-  },
   "javonte green|OUT|2026-12-12": {
    "first_src": "espn_injuries",
    "first_ts": "2026-12-12T21:42:00+00:00",
@@ -1253,6 +1253,14 @@
    "first_ts": "2026-12-31T01:09:00+00:00",
    "seen": {
     "espn_injuries": "2026-12-31T01:09:00+00:00"
+   }
+  },
+  "jaxson hayes|OUT|2026-12-31": {
+   "first_src": "bsky_sportsethos",
+   "first_ts": "2027-01-01T00:05:45+00:00",
+   "seen": {
+    "bsky_sportsethos": "2027-01-01T00:05:45+00:00",
+    "espn_injuries": "2027-01-01T00:06:00+00:00"
    }
   },
   "jaylen brown|OUT|2026-12-11": {
@@ -1510,6 +1518,13 @@
     "espn_injuries": "2026-12-17T18:23:00+00:00"
    }
   },
+  "josh green|OUT|2026-12-31": {
+   "first_src": "espn_injuries",
+   "first_ts": "2027-01-01T00:13:00+00:00",
+   "seen": {
+    "espn_injuries": "2027-01-01T00:13:00+00:00"
+   }
+  },
   "josh okogie|OUT|2026-12-27": {
    "first_src": "espn_injuries",
    "first_ts": "2026-12-28T00:34:00+00:00",
@@ -1584,11 +1599,12 @@
     "espn_injuries": "2026-12-30T00:05:00+00:00"
    }
   },
-  "karlanthony towns|NEWS|2026-12-10": {
-   "first_src": "espn_news",
-   "first_ts": "2026-12-10T23:59:50+00:00",
+  "jusuf nurkic|OUT|2026-12-31": {
+   "first_src": "espn_injuries",
+   "first_ts": "2027-01-01T00:02:00+00:00",
    "seen": {
-    "espn_news": "2026-12-10T23:59:50+00:00"
+    "bsky_rotowire": "2027-01-01T00:02:21+00:00",
+    "espn_injuries": "2027-01-01T00:02:00+00:00"
    }
   },
   "karlanthony towns|NEWS|2026-12-14": {
@@ -2017,6 +2033,13 @@
     "espn_injuries": "2026-12-30T22:08:00+00:00"
    }
   },
+  "michael porter|OUT|2026-12-31": {
+   "first_src": "espn_injuries",
+   "first_ts": "2027-01-01T00:19:00+00:00",
+   "seen": {
+    "espn_injuries": "2027-01-01T00:19:00+00:00"
+   }
+  },
   "mikel brown|OUT|2026-12-21": {
    "first_src": "espn_injuries",
    "first_ts": "2026-12-21T18:20:00+00:00",
@@ -2262,13 +2285,6 @@
     "espn_injuries": "2026-12-17T22:13:00+00:00"
    }
   },
-  "paul reed|OUT|2026-12-10": {
-   "first_src": "espn_injuries",
-   "first_ts": "2026-12-11T03:25:00+00:00",
-   "seen": {
-    "espn_injuries": "2026-12-11T03:25:00+00:00"
-   }
-  },
   "paul reed|OUT|2026-12-12": {
    "first_src": "espn_injuries",
    "first_ts": "2026-12-12T21:43:00+00:00",
@@ -2507,6 +2523,13 @@
    "first_ts": "2026-12-31T22:31:00+00:00",
    "seen": {
     "espn_injuries": "2026-12-31T22:31:00+00:00"
+   }
+  },
+  "saddiq bey|AVAILABLE|2026-12-31": {
+   "first_src": "bsky_sportsethos",
+   "first_ts": "2027-01-01T00:46:49+00:00",
+   "seen": {
+    "bsky_sportsethos": "2027-01-01T00:46:49+00:00"
    }
   },
   "saddiq bey|NEWS|2026-12-28": {
